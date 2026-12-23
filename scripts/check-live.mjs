@@ -7,7 +7,7 @@ const jobs = Object.entries(known).map(([p, v]) => async () => {
 	const r = await fetch(base + p, { redirect: 'manual', headers: UA }), to = (r.headers.get('location') || '').replace(base, ''), body = r.status === 200 ? await r.text() : '';
 	if (p.startsWith('/go/')) { const s = p.slice(4).replace(/\/$/, ''); if (r.status !== 302 || to !== target(offers[s], '') || !/noindex/.test(r.headers.get('x-robots-tag') || '')) bad.push(`${p} ${r.status} ${to}`); return; }
 	if (r.status !== v[0] && !(v[0] === 301 && r.status === 308)) return bad.push(`${p} want ${v[0]} got ${r.status}`);
-	if (v[1] && to !== v[1]) bad.push(`${p} want ${v[1]} got ${to}`);
+	if (v[1] && to !== v[1].replace('https://sbalit.cz', '')) bad.push(`${p} want ${v[1]} got ${to}`);
 	if (body.includes('<html') && !/name="robots" content="[^"]*noindex/.test(body)) { const c = /rel="canonical" href="([^"]+)"/.exec(body)?.[1]; if (c !== 'https://sbalit.cz' + p) bad.push(`${p} canonical ${c}`); if (base === 'https://sbalit.cz' && r.headers.get('x-robots-tag')) bad.push(`${p} x-robots-tag ${r.headers.get('x-robots-tag')}`); }
 });
 const q = [...jobs]; await Promise.all(Array.from({ length: 8 }, async () => { for (let j; (j = q.shift());) await j().catch((e) => bad.push(String(e))); }));

@@ -650,7 +650,7 @@ a.sb-chip:hover { background: var(--violet); color: #fff; }
 .sb-404 .sb-hero__lead { margin-inline: auto; }
 
 /* Complianz banner tuned to brand */
-.cmplz-cookiebanner .cmplz-btn.cmplz-accept { background: var(--pink) !important; border-color: var(--pink) !important; }
+.cmplz-cookiebanner .cmplz-btn.cmplz-accept { background: var(--pink-d) !important; border-color: var(--pink-d) !important; }
 
 /* ---------- v2.0.1 refinements ---------- */
 /* landing/blog heroes: tilted rounded photo instead of the home blob */
