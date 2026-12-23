@@ -1,0 +1,660 @@
+{
+ "znameni": [
+  {
+   "slug": "beran",
+   "nazev": "Beran",
+   "od": "21. 3.",
+   "do": "20. 4.",
+   "zivel": "oheň",
+   "kvalita": "kardinální",
+   "vladce": "Mars"
+  },
+  {
+   "slug": "byk",
+   "nazev": "Býk",
+   "od": "21. 4.",
+   "do": "21. 5.",
+   "zivel": "země",
+   "kvalita": "pevná",
+   "vladce": "Venuše"
+  },
+  {
+   "slug": "blizenci",
+   "nazev": "Blíženci",
+   "od": "22. 5.",
+   "do": "21. 6.",
+   "zivel": "vzduch",
+   "kvalita": "proměnlivá",
+   "vladce": "Merkur"
+  },
+  {
+   "slug": "rak",
+   "nazev": "Rak",
+   "od": "22. 6.",
+   "do": "22. 7.",
+   "zivel": "voda",
+   "kvalita": "kardinální",
+   "vladce": "Měsíc"
+  },
+  {
+   "slug": "lev",
+   "nazev": "Lev",
+   "od": "23. 7.",
+   "do": "22. 8.",
+   "zivel": "oheň",
+   "kvalita": "pevná",
+   "vladce": "Slunce"
+  },
+  {
+   "slug": "panna",
+   "nazev": "Panna",
+   "od": "23. 8.",
+   "do": "22. 9.",
+   "zivel": "země",
+   "kvalita": "proměnlivá",
+   "vladce": "Merkur"
+  },
+  {
+   "slug": "vahy",
+   "nazev": "Váhy",
+   "od": "23. 9.",
+   "do": "23. 10.",
+   "zivel": "vzduch",
+   "kvalita": "kardinální",
+   "vladce": "Venuše"
+  },
+  {
+   "slug": "stir",
+   "nazev": "Štír",
+   "od": "24. 10.",
+   "do": "22. 11.",
+   "zivel": "voda",
+   "kvalita": "pevná",
+   "vladce": "Pluto (tradičně Mars)"
+  },
+  {
+   "slug": "strelec",
+   "nazev": "Střelec",
+   "od": "23. 11.",
+   "do": "21. 12.",
+   "zivel": "oheň",
+   "kvalita": "proměnlivá",
+   "vladce": "Jupiter"
+  },
+  {
+   "slug": "kozoroh",
+   "nazev": "Kozoroh",
+   "od": "22. 12.",
+   "do": "20. 1.",
+   "zivel": "země",
+   "kvalita": "kardinální",
+   "vladce": "Saturn"
+  },
+  {
+   "slug": "vodnar",
+   "nazev": "Vodnář",
+   "od": "21. 1.",
+   "do": "20. 2.",
+   "zivel": "vzduch",
+   "kvalita": "pevná",
+   "vladce": "Uran (tradičně Saturn)"
+  },
+  {
+   "slug": "ryby",
+   "nazev": "Ryby",
+   "od": "21. 2.",
+   "do": "20. 3.",
+   "zivel": "voda",
+   "kvalita": "proměnlivá",
+   "vladce": "Neptun (tradičně Jupiter)"
+  }
+ ],
+ "pary": {
+  "beran|beran": {
+   "skore": 7,
+   "titulek": "Dva ohně, které se rozhoří rychle",
+   "text": "Dva Berani spolu zažijí rychlý start, spoustu akce a málokdy nudu. Oba ale chtějí mít poslední slovo, takže jejich hádky bývají hlasité, zato krátké.",
+   "plus": "Společná odvaha zkoušet nové věci",
+   "pozor": "Soupeření o to, kdo vede"
+  },
+  "beran|byk": {
+   "skore": 5,
+   "titulek": "Spěch potkává trpělivost",
+   "text": "Beran chce všechno hned, Býk si potřebuje věci promyslet a vychutnat. Fyzická přitažlivost tu bývá silná, tempo vztahu ale musí oba hledat vědomě.",
+   "plus": "Beran přinese odvahu, Býk stabilitu",
+   "pozor": "Netrpělivost proti tvrdohlavosti"
+  },
+  "beran|blizenci": {
+   "skore": 8,
+   "titulek": "Jiskra a vtip v jednom balení",
+   "text": "Blíženci Berana baví a Beran je zase strhne k činům místo nekonečného plánování. Vztah je hravý, plný výletů a rozhovorů do noci.",
+   "plus": "Spolu se skoro nikdy nenudí",
+   "pozor": "Na hlubší city zbývá málo prostoru"
+  },
+  "beran|rak": {
+   "skore": 3,
+   "titulek": "Oheň, který vaří vodu",
+   "text": "Přímočarý Beran a citlivý Rak mluví každý jiným jazykem. Co Beran myslí jako upřímnost, bere Rak jako ránu, a Rakovo uražené mlčení zase Berana dráždí.",
+   "plus": "Rak naučí Berana něze, Beran Raka odvaze",
+   "pozor": "Zraněné city po nedomyšlených slovech"
+  },
+  "beran|lev": {
+   "skore": 9,
+   "titulek": "Dva králové, a přesto to klape",
+   "text": "Beran a Lev sdílejí vášeň, hrdost i chuť do života. Když se naučí střídat v roli toho, kdo vede, vznikne velmi živý a věrný pár.",
+   "plus": "Vzájemný obdiv a vášeň",
+   "pozor": "Ješitnost při sporech"
+  },
+  "beran|panna": {
+   "skore": 4,
+   "titulek": "Zbrklost v diáři pečlivé Panny",
+   "text": "Beran jedná instinktivně, Panna chce plán a detaily. Panna mu vyčítá zbrklost, on jí puntičkářství, a oba to nesou těžko.",
+   "plus": "Panna dotáhne Beranovy nápady do konce",
+   "pozor": "Výtky proti netrpělivosti"
+  },
+  "beran|vahy": {
+   "skore": 7,
+   "titulek": "Já a my na opačných koncích",
+   "text": "Beran a Váhy stojí ve zvěrokruhu proti sobě, a právě proto se umí doplnit. Beran dodá rozhodnost, Váhy diplomacii a šarm.",
+   "plus": "Silná vzájemná přitažlivost",
+   "pozor": "Váhy váhají, Beran tlačí"
+  },
+  "beran|stir": {
+   "skore": 4,
+   "titulek": "Mars proti Marsu",
+   "text": "Obě znamení mají tradičně za vládce Mars, takže vášeň nechybí, zato chybí brzdy. Beran hraje otevřeně, Štír skrytě, a nedůvěra se snadno změní v mocenský boj.",
+   "plus": "Intenzivní fyzická chemie",
+   "pozor": "Boj o kontrolu"
+  },
+  "beran|strelec": {
+   "skore": 9,
+   "titulek": "Dobrodruzi na stejné cestě",
+   "text": "Beran a Střelec spolu nejraději vyrážejí: na hory, na festival, na druhý konec světa. Oba jsou upřímní a jejich spor se rychle promění ve smích.",
+   "plus": "Spontánnost a společná dobrodružství",
+   "pozor": "Nikdo nehlídá každodenní povinnosti"
+  },
+  "beran|kozoroh": {
+   "skore": 3,
+   "titulek": "Plyn proti ruční brzdě",
+   "text": "Kozoroh staví vztah krok za krokem, Beran by nejraději skočil rovnou do toho. Kozoroh pak Beranovi připadá chladný a Beran Kozorohovi nezodpovědný.",
+   "plus": "Respekt k ambicím toho druhého",
+   "pozor": "Rozdílné tempo rozhodování"
+  },
+  "beran|vodnar": {
+   "skore": 8,
+   "titulek": "Dva rebelové s vlastní hlavou",
+   "text": "Vodnář přinese originální nápady a Beran energii proměnit je ve skutek. Oba si cení svobody, takže na sebe zbytečně netlačí.",
+   "plus": "Respekt k nezávislosti",
+   "pozor": "Vodnářův odstup může Berana mrzet"
+  },
+  "beran|ryby": {
+   "skore": 5,
+   "titulek": "Bojovník a snílek",
+   "text": "Ryby jsou jemné a vnímavé, Beran přímý a hlučný. Beran chce Ryby chránit a ony mu ukážou romantiku, jen se vedle něj snadno cítí přehlížené.",
+   "plus": "Beran dodá Rybám odvahu",
+   "pozor": "Necitlivé poznámky bolí víc, než Beran čeká"
+  },
+  "byk|byk": {
+   "skore": 8,
+   "titulek": "Dva gurmáni u jednoho stolu",
+   "text": "Dva Býci si rozumějí ve všem, co jde ochutnat, osahat a v klidu si užít doma. Vztah je stabilní a věrný, jen z něj snadno zbude pohodlný stereotyp.",
+   "plus": "Spolehlivost a společné požitky",
+   "pozor": "Tvrdohlavost na obou stranách"
+  },
+  "byk|blizenci": {
+   "skore": 5,
+   "titulek": "Klidný přístav a poryv větru",
+   "text": "Býk touží po jistotě, Blíženci po změně a nových podnětech. Býk umí Blížence uzemnit, jejich těkavost ho ale znejisťuje.",
+   "plus": "Blíženci Býka rozhýbou",
+   "pozor": "Nestálost proti potřebě jistoty"
+  },
+  "byk|rak": {
+   "skore": 9,
+   "titulek": "Domov, kam se rádi vracíte",
+   "text": "Býk a Rak chtějí to samé: bezpečný domov, věrnost a dobré jídlo na stole. Rak dává citovou hloubku, Býk pevnou oporu.",
+   "plus": "Pocit bezpečí a péče",
+   "pozor": "Uzavřenost před světem venku"
+  },
+  "byk|lev": {
+   "skore": 4,
+   "titulek": "Pohodlí versus potlesk",
+   "text": "Lev chce obdiv a velká gesta, Býk klid a rozumné utrácení. Oba jsou pevná znamení, takže se z každého ústupku stane soutěž ve vytrvalosti.",
+   "plus": "Oba jsou loajální a stálí",
+   "pozor": "Nikdo nechce povolit první"
+  },
+  "byk|panna": {
+   "skore": 9,
+   "titulek": "Pevná půda pod nohama",
+   "text": "Býk a Panna si rozumějí bez velkých slov. Praktičnost, smysl pro řád a tichá péče z nich dělají pár, který vydrží.",
+   "plus": "Společné hodnoty",
+   "pozor": "Málo spontánnosti a překvapení"
+  },
+  "byk|vahy": {
+   "skore": 5,
+   "titulek": "Dvě děti Venuše",
+   "text": "Obě znamení mají za vládkyni Venuši, takže je spojuje láska ke kráse a pohodlí. Váhy ale potřebují společnost a lehkost, Býk soukromí a jistotu.",
+   "plus": "Společný vkus a smysl pro romantiku",
+   "pozor": "Různá potřeba společenského života"
+  },
+  "byk|stir": {
+   "skore": 7,
+   "titulek": "Magnetická osa zvěrokruhu",
+   "text": "Býk a Štír stojí proti sobě a přitahují se velmi silně. Oba jsou věrní a vytrvalí, jen jejich umíněnost umí z hádky udělat zákopovou válku.",
+   "plus": "Hluboká vášeň a loajalita",
+   "pozor": "Majetnickost a neochota odpustit"
+  },
+  "byk|strelec": {
+   "skore": 4,
+   "titulek": "Gauč proti batohu",
+   "text": "Střelec chce svobodu a nová místa, Býk svůj osvědčený rytmus. Střelcova upřímnost Býka uráží a Býkova opatrnost Střelce nudí.",
+   "plus": "Střelec přinese humor, Býk zázemí",
+   "pozor": "Rozdílná potřeba volnosti"
+  },
+  "byk|kozoroh": {
+   "skore": 9,
+   "titulek": "Stavitelé společné budoucnosti",
+   "text": "Býk a Kozoroh plánují dlouhodobě a dodržují slovo. Navenek působí střídmě, doma si ale vytvoří pevný a laskavý svět.",
+   "plus": "Spolehlivost a společné cíle",
+   "pozor": "Práce může vytlačit romantiku"
+  },
+  "byk|vodnar": {
+   "skore": 3,
+   "titulek": "Tradice proti revoluci",
+   "text": "Býk se drží osvědčeného, Vodnář chce všechno dělat jinak. Ani jeden necouvne, takže tenhle vztah stojí hodně trpělivosti.",
+   "plus": "Oba se mohou naučit nový pohled",
+   "pozor": "Neustálé střety o principy"
+  },
+  "byk|ryby": {
+   "skore": 8,
+   "titulek": "Něha, která má kořeny",
+   "text": "Ryby dodají Býkovi romantiku a fantazii, Býk Rybám pocit bezpečí. Je to jemný, smyslný vztah, ve kterém se oba cítí přijímaní.",
+   "plus": "Vzájemná péče a smyslnost",
+   "pozor": "Ryby mohou utíkat před realitou"
+  },
+  "blizenci|blizenci": {
+   "skore": 7,
+   "titulek": "Rozhovor, který nikdy nekončí",
+   "text": "Dva Blíženci si mají pořád co říct a spolu se nenudí ani minutu. Horší je to se závazky a s tím, kdo tentokrát nakoupí.",
+   "plus": "Zvídavost a humor",
+   "pozor": "Povrchnost a nespolehlivost"
+  },
+  "blizenci|rak": {
+   "skore": 5,
+   "titulek": "Slova a pocity",
+   "text": "Blíženci řeší věci hlavou, Rak srdcem. Rak potřebuje ujištění a blízkost, kterou Blíženci nedávají spontánně.",
+   "plus": "Blíženci Raka rozveselí",
+   "pozor": "Rak se cítí citově opomíjený"
+  },
+  "blizenci|lev": {
+   "skore": 8,
+   "titulek": "Hvězda a její nejlepší publikum",
+   "text": "Blíženci Lva baví a obdivují, Lev jim vrací vřelost a velkorysost. Spolu rádi vyrážejí do společnosti, kde bývají středem pozornosti.",
+   "plus": "Hravost a společenský život",
+   "pozor": "Lev chce víc věrné pozornosti"
+  },
+  "blizenci|panna": {
+   "skore": 4,
+   "titulek": "Dva Merkurové, dva styly",
+   "text": "Obě znamení vládne Merkur, Blíženci ale myslí do šířky a Panna do hloubky. Panna začne opravovat a Blíženci se vzdálí.",
+   "plus": "Chytré a věcné rozhovory",
+   "pozor": "Kritika a nervozita"
+  },
+  "blizenci|vahy": {
+   "skore": 9,
+   "titulek": "Lehkost, která má styl",
+   "text": "Blíženci a Váhy jsou oba vzduch: komunikativní, společenští a zvědaví. Jejich vztah je plný kultury, přátel a debat o všem možném.",
+   "plus": "Výborná komunikace",
+   "pozor": "Těžká témata odkládají"
+  },
+  "blizenci|stir": {
+   "skore": 4,
+   "titulek": "Otevřená kniha a zamčený deník",
+   "text": "Blíženci sdílejí všechno, Štír skoro nic. Štír touží po hloubce a výlučnosti a Blížencova koketnost v něm budí podezření.",
+   "plus": "Vzájemná zvědavost",
+   "pozor": "Žárlivost a nedůvěra"
+  },
+  "blizenci|strelec": {
+   "skore": 7,
+   "titulek": "Zvědavci na cestě kolem světa",
+   "text": "Blíženci a Střelec jsou protilehlá znamení a oba milují poznávání. Blíženci sbírají informace, Střelec jejich smysl, a mluvit spolu můžou celé hodiny.",
+   "plus": "Dobrodružství a svoboda",
+   "pozor": "Nikdo se nechce vázat"
+  },
+  "blizenci|kozoroh": {
+   "skore": 4,
+   "titulek": "Hra a povinnost",
+   "text": "Kozoroh bere život vážně, Blíženci s nadhledem. Kozoroh je pak považuje za lehkomyslné a Blíženci jeho za suchara.",
+   "plus": "Kozoroh dodá řád",
+   "pozor": "Rozdílné priority"
+  },
+  "blizenci|vodnar": {
+   "skore": 9,
+   "titulek": "Dvě hlavy plné nápadů",
+   "text": "Blíženci a Vodnář si rozumějí intelektuálně i v potřebě volnosti. Vztah připomíná přátelství, ve kterém ovšem hodně jiskří.",
+   "plus": "Mentální souznění",
+   "pozor": "Emoce zůstávají stranou"
+  },
+  "blizenci|ryby": {
+   "skore": 3,
+   "titulek": "Vítr nad mlhou",
+   "text": "Ryby cítí, Blíženci analyzují. Ryby potřebují citovou jistotu, Blíženci prostor a změnu, a tak se často míjejí.",
+   "plus": "Oba jsou přizpůsobiví",
+   "pozor": "Nejasnosti a nedorozumění"
+  },
+  "rak|rak": {
+   "skore": 8,
+   "titulek": "Dvě ulity, jeden domov",
+   "text": "Dva Raci si rozumějí v citech i v potřebě mít kam se vracet. Umějí se o sebe starat, ale také se spolu ponořit do špatných nálad.",
+   "plus": "Hluboké porozumění",
+   "pozor": "Přecitlivělost a výčitky"
+  },
+  "rak|lev": {
+   "skore": 5,
+   "titulek": "Péče pro krále",
+   "text": "Rak rád pečuje a Lev rád přijímá obdiv. Funguje to, dokud Rak nemá pocit, že dává víc, než dostává.",
+   "plus": "Vřelost a rodinné hodnoty",
+   "pozor": "Lev touží po publiku, Rak po soukromí"
+  },
+  "rak|panna": {
+   "skore": 8,
+   "titulek": "Tichá spolehlivost",
+   "text": "Panna pomáhá prakticky, Rak citově, a spolu tvoří pečující tým. Oba jsou opatrní a důvěru budují postupně.",
+   "plus": "Vzájemná starostlivost",
+   "pozor": "Přehnané obavy z budoucnosti"
+  },
+  "rak|vahy": {
+   "skore": 3,
+   "titulek": "Domov proti salonu",
+   "text": "Rak chce večer zůstat doma, Váhy chtějí mezi lidi a za kulturou. Obě znamení jsou kardinální, chtějí tedy vést, každé ale jiným směrem.",
+   "plus": "Oba stojí o harmonii",
+   "pozor": "Zametání problémů pod koberec"
+  },
+  "rak|stir": {
+   "skore": 10,
+   "titulek": "Hloubka, která se nebojí",
+   "text": "Rak a Štír patří k nejčastěji doporučovaným dvojicím zvěrokruhu. Oba cítí intenzivně, cení si věrnosti a dokážou spolu vybudovat velmi pevné pouto.",
+   "plus": "Citová hloubka a věrnost",
+   "pozor": "Uražené mlčení po hádce"
+  },
+  "rak|strelec": {
+   "skore": 4,
+   "titulek": "Krb a cestovní mapa",
+   "text": "Střelec potřebuje volnost a jeho přímost umí bolet. Rak hledá jistotu, kterou Střelec nerad slibuje.",
+   "plus": "Střelec Rakovi rozšíří obzory",
+   "pozor": "Rozdílná potřeba blízkosti"
+  },
+  "rak|kozoroh": {
+   "skore": 7,
+   "titulek": "Srdce a pevná ruka",
+   "text": "Rak a Kozoroh leží naproti sobě a doplňují se: Rak přináší cit, Kozoroh strukturu. Oba chtějí rodinu a bezpečí.",
+   "plus": "Společný smysl pro rodinu",
+   "pozor": "Kozoroh city nedává najevo"
+  },
+  "rak|vodnar": {
+   "skore": 4,
+   "titulek": "Teplo proti odstupu",
+   "text": "Vodnář je přátelský, ale citově odtažitý, a Rak touží po blízkosti. Rak se pak může cítit osamělý i ve vztahu.",
+   "plus": "Vodnář přináší čerstvé pohledy",
+   "pozor": "Citový chlad"
+  },
+  "rak|ryby": {
+   "skore": 9,
+   "titulek": "Porozumění beze slov",
+   "text": "Rak a Ryby se chápou, ani nemusí nic vysvětlovat. Je to něžný, romantický a empatický pár, kterému občas chybí realismus.",
+   "plus": "Empatie a romantika",
+   "pozor": "Únik do nálad a snů"
+  },
+  "lev|lev": {
+   "skore": 6,
+   "titulek": "Dvojitá hvězda",
+   "text": "Dva Lvi se navzájem obdivují a rádi se spolu ukazují. Potíž nastane, když chtějí být středem pozornosti ve stejnou chvíli.",
+   "plus": "Velkorysost a vášeň",
+   "pozor": "Souboj ega"
+  },
+  "lev|panna": {
+   "skore": 5,
+   "titulek": "Reflektor a zákulisí",
+   "text": "Lev zazáří a Panna se postará, aby všechno fungovalo. Panna ale ráda upozorňuje na chyby a Lev nesnáší, když se mu něco vytýká.",
+   "plus": "Vzájemně si pomáhají",
+   "pozor": "Kritika proti hrdosti"
+  },
+  "lev|vahy": {
+   "skore": 8,
+   "titulek": "Pár, který se umí ukázat",
+   "text": "Lev a Váhy milují krásu, společnost a romantická gesta. Váhy umějí Lvovi lichotit a Lev jim dodává sebevědomí.",
+   "plus": "Romantika a elegance",
+   "pozor": "Hodně výdajů na zábavu"
+  },
+  "lev|stir": {
+   "skore": 4,
+   "titulek": "Dvě silné vůle",
+   "text": "Lev a Štír jsou pevná znamení s velkou hrdostí. Vášeň mezi nimi bývá velká, ustoupit ale nechce ani jeden.",
+   "plus": "Silná přitažlivost",
+   "pozor": "Mocenské hry"
+  },
+  "lev|strelec": {
+   "skore": 9,
+   "titulek": "Velkorysí a nebojácní",
+   "text": "Lev a Střelec spolu prožívají život naplno. Mají stejný smysl pro humor, optimismus a chuť riskovat.",
+   "plus": "Optimismus a radost ze života",
+   "pozor": "Přehlížení starostí"
+  },
+  "lev|kozoroh": {
+   "skore": 4,
+   "titulek": "Zábava proti zodpovědnosti",
+   "text": "Kozoroh je rezervovaný a šetrný, Lev štědrý a hlučný. Mohou se respektovat, ale v lásce si rozumějí hůř.",
+   "plus": "Ambice obou",
+   "pozor": "Rozdílné hodnoty"
+  },
+  "lev|vodnar": {
+   "skore": 7,
+   "titulek": "Srdce a rozum na opačných březích",
+   "text": "Lev a Vodnář jsou protilehlá znamení: Lev chce osobní obdiv, Vodnář myslí na celek. Přitahují se právě touto odlišností.",
+   "plus": "Vzájemná inspirace",
+   "pozor": "Vodnář nedává Lvovi dost pozornosti"
+  },
+  "lev|ryby": {
+   "skore": 4,
+   "titulek": "Pódium a sen",
+   "text": "Ryby Lva obdivují a Lev je rád ochraňuje. Rybí citlivost ale Lev občas přehlédne a Ryby se stáhnou do sebe.",
+   "plus": "Romantika na obou stranách",
+   "pozor": "Nerovnováha v pozornosti"
+  },
+  "panna|panna": {
+   "skore": 7,
+   "titulek": "Dva perfekcionisté",
+   "text": "Dvě Panny si rozumějí v pořádku, plánech i ve smyslu pro detail. Vztah je spolehlivý, jen se v něm snadno hromadí drobné výtky.",
+   "plus": "Spolehlivost a pečlivost",
+   "pozor": "Přílišná kritičnost"
+  },
+  "panna|vahy": {
+   "skore": 5,
+   "titulek": "Analýza a estetika",
+   "text": "Panna řeší, jak věci fungují, Váhy, jak vypadají. Obě znamení jsou zdvořilá, Panna ale může Váhám připadat příliš strohá.",
+   "plus": "Vzájemná ohleduplnost",
+   "pozor": "Nerozhodnost a puntičkářství"
+  },
+  "panna|stir": {
+   "skore": 8,
+   "titulek": "Tichá síla",
+   "text": "Panna a Štír jsou oba pozorní, zdrženliví a věrní. Panna dává Štírovi spolehlivost, Štír jí citovou hloubku.",
+   "plus": "Důvěra a loajalita",
+   "pozor": "Pannina kritika narazí na Štírovu hrdost"
+  },
+  "panna|strelec": {
+   "skore": 3,
+   "titulek": "Seznam úkolů a mapa světa",
+   "text": "Střelec chce volnost a velký obraz, Panna detail a jistotu. Jako proměnlivá znamení se sice přizpůsobí, únava ale přijde rychle.",
+   "plus": "Mohou se od sebe hodně naučit",
+   "pozor": "Panna kritizuje, Střelec utíká"
+  },
+  "panna|kozoroh": {
+   "skore": 9,
+   "titulek": "Plán, který vyjde",
+   "text": "Panna a Kozoroh jsou zemská dvojice, která umí budovat. Spojuje je píle, spolehlivost a tichá náklonnost.",
+   "plus": "Stabilita a respekt",
+   "pozor": "Málo hravosti"
+  },
+  "panna|vodnar": {
+   "skore": 4,
+   "titulek": "Pořádek a experiment",
+   "text": "Vodnář chce pravidla měnit, Panna je dodržovat. Spolu vedou zajímavé debaty, v každodenním životě se ale míjejí.",
+   "plus": "Intelektuální výměna",
+   "pozor": "Citový odstup obou"
+  },
+  "panna|ryby": {
+   "skore": 7,
+   "titulek": "Rozum a duše",
+   "text": "Panna a Ryby jsou protilehlá znamení: Panna praktická, Ryby snivé. Pokud se vzájemně respektují, doplňují se překvapivě dobře.",
+   "plus": "Panna uzemní, Ryby změkčí",
+   "pozor": "Panna kárá Rybí chaos"
+  },
+  "vahy|vahy": {
+   "skore": 7,
+   "titulek": "Harmonie na druhou",
+   "text": "Dvoje Váhy spolu tvoří elegantní a zdvořilý pár. Jen spolu neumějí rozhodovat a nepříjemné rozhovory odkládají.",
+   "plus": "Romantika a ohleduplnost",
+   "pozor": "Nerozhodnost"
+  },
+  "vahy|stir": {
+   "skore": 5,
+   "titulek": "Šarm a intenzita",
+   "text": "Váhy okouzlí Štíra lehkostí, Štír Váhy hloubkou. Štír ale chce výlučnost a Váhy rády flirtují se světem.",
+   "plus": "Silné vzájemné okouzlení",
+   "pozor": "Štírova žárlivost"
+  },
+  "vahy|strelec": {
+   "skore": 8,
+   "titulek": "Lehkost s výhledem",
+   "text": "Váhy a Střelec spolu rádi cestují, chodí do společnosti a smějí se. Střelec přináší odvahu, Váhy styl.",
+   "plus": "Optimismus a zábava",
+   "pozor": "Střelcova přímost může Váhy urazit"
+  },
+  "vahy|kozoroh": {
+   "skore": 3,
+   "titulek": "Krása proti povinnosti",
+   "text": "Kozoroh pracuje, Váhy chtějí užívat. Obě kardinální znamení chtějí určovat směr, každé ale po svém.",
+   "plus": "Váhy Kozoroha rozjasní",
+   "pozor": "Chlad a výčitky"
+  },
+  "vahy|vodnar": {
+   "skore": 9,
+   "titulek": "Rovný s rovným",
+   "text": "Váhy a Vodnář sdílejí lásku k myšlenkám, přátelům a férovosti. Je to vztah dvou rovnocenných partnerů, kteří se nemusí hlídat.",
+   "plus": "Komunikace a rovnost",
+   "pozor": "Málo emocionální hloubky"
+  },
+  "vahy|ryby": {
+   "skore": 4,
+   "titulek": "Romantika bez kotvy",
+   "text": "Ryby i Váhy jsou romantici, Váhy ale chtějí rovnováhu a Ryby emoce. Obě znamení se vyhýbají konfliktům, takže problémy rostou potichu.",
+   "plus": "Něha a romantika",
+   "pozor": "Nevyslovené problémy"
+  },
+  "stir|stir": {
+   "skore": 6,
+   "titulek": "Dva vulkány pod hladinou",
+   "text": "Dva Štíři se navzájem prohlédnou a fascinují. Vášeň mezi nimi je obrovská, nedůvěra bohužel také.",
+   "plus": "Velmi silné pouto",
+   "pozor": "Kontrola a pomstychtivost"
+  },
+  "stir|strelec": {
+   "skore": 5,
+   "titulek": "Tajemství a otevřené okno",
+   "text": "Štír chce hloubku a výlučnost, Střelec svobodu a upřímnost bez filtru. Fascinace bývá silná, ale krátká.",
+   "plus": "Střelec Štírovi odlehčí",
+   "pozor": "Majetnickost proti potřebě volnosti"
+  },
+  "stir|kozoroh": {
+   "skore": 8,
+   "titulek": "Dva strategové",
+   "text": "Štír a Kozoroh jsou ambiciózní, věrní a vytrvalí. Spolu dokážou hodně a jejich vztah drží pevně i v těžkých časech.",
+   "plus": "Loajalita a odhodlání",
+   "pozor": "Oba skrývají city"
+  },
+  "stir|vodnar": {
+   "skore": 3,
+   "titulek": "Vášeň a odstup",
+   "text": "Štír touží po citové intenzitě, kterou Vodnář dává jen těžko. Obě pevná znamení si navíc stojí za svým.",
+   "plus": "Podnětné rozhovory",
+   "pozor": "Neporozumění v citech"
+  },
+  "stir|ryby": {
+   "skore": 9,
+   "titulek": "Hluboká voda",
+   "text": "Štír a Ryby se navzájem cítí a chrání. Štír dává Rybám sílu, Ryby Štírovi něhu a bezpečí.",
+   "plus": "Intuice a hloubka",
+   "pozor": "Silné emoce bez ventilu"
+  },
+  "strelec|strelec": {
+   "skore": 8,
+   "titulek": "Dva cestovatelé",
+   "text": "Dva Střelci spolu objevují svět a nikdy si nezakazují volnost. Vztah je veselý, plánovat se v něm ale moc nedá.",
+   "plus": "Svoboda a smích",
+   "pozor": "Nespolehlivost"
+  },
+  "strelec|kozoroh": {
+   "skore": 5,
+   "titulek": "Optimista a realista",
+   "text": "Střelec věří, že to dobře dopadne, Kozoroh se raději pojistí. Doplňovat se mohou, pokud se nepřestanou respektovat.",
+   "plus": "Vzájemné vyvážení",
+   "pozor": "Kozoroh brzdí, Střelec se vzdaluje"
+  },
+  "strelec|vodnar": {
+   "skore": 8,
+   "titulek": "Svobodní duchové",
+   "text": "Střelec a Vodnář si nechávají prostor a spojuje je zájem o svět a o lidi. Je to přátelský, otevřený vztah bez dusna.",
+   "plus": "Volnost a společné ideály",
+   "pozor": "Závazky odkládají"
+  },
+  "strelec|ryby": {
+   "skore": 4,
+   "titulek": "Dva Jupiterové, dvě nálady",
+   "text": "Obě znamení tradičně vládne Jupiter, Střelec je ale extrovert a Ryby jsou citlivé. Střelcova přímost Ryby snadno zraní.",
+   "plus": "Společný idealismus",
+   "pozor": "Necitlivost a útěky"
+  },
+  "kozoroh|kozoroh": {
+   "skore": 7,
+   "titulek": "Dva cíle, jeden kalendář",
+   "text": "Dva Kozorozi spolu budují kariéru i domov a rozumějí si v zodpovědnosti. Romantiku si ale někdy musí naplánovat.",
+   "plus": "Spolehlivost",
+   "pozor": "Práce místo lásky"
+  },
+  "kozoroh|vodnar": {
+   "skore": 5,
+   "titulek": "Tradice a budoucnost",
+   "text": "Kozoroh i Vodnář tradičně patří Saturnu, a mají proto společnou vážnost. Kozoroh ale chce pravidla, Vodnář změnu.",
+   "plus": "Vzájemný respekt",
+   "pozor": "Citová zdrženlivost obou"
+  },
+  "kozoroh|ryby": {
+   "skore": 8,
+   "titulek": "Přístav pro snílka",
+   "text": "Kozoroh dává Rybám jistotu, Ryby Kozorohovi teplo a fantazii. Vztah funguje něžně a dlouhodobě.",
+   "plus": "Vzájemné doplnění",
+   "pozor": "Kozoroh může Rybí city přehlížet"
+  },
+  "vodnar|vodnar": {
+   "skore": 7,
+   "titulek": "Klub originálů",
+   "text": "Dva Vodnáři mají spoustu společných zájmů a respektují nezávislost toho druhého. Hluboké city ale spolu sdílejí jen ztěžka.",
+   "plus": "Přátelství a svoboda",
+   "pozor": "Odstup"
+  },
+  "vodnar|ryby": {
+   "skore": 5,
+   "titulek": "Ideály a sny",
+   "text": "Vodnář myslí na lidstvo, Ryby na jednoho konkrétního člověka. Oba jsou idealisté, Ryby ale potřebují víc citové blízkosti.",
+   "plus": "Soucit a víra v lepší svět",
+   "pozor": "Ryby se cítí opomíjené"
+  },
+  "ryby|ryby": {
+   "skore": 7,
+   "titulek": "Dvě ryby v jednom akváriu",
+   "text": "Dvoje Ryby se chápou citově i bez vysvětlování. Snadno se ale spolu ztratí ve snech a praktické věci zůstanou ležet.",
+   "plus": "Hluboká empatie",
+   "pozor": "Málo realismu"
+  }
+ }
+}

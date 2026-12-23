@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import { content, ctaBand, focusFilter, hasPhoto, hero, photo, photoSlot, plural, top, type Ctx } from '../lib/render';
+import { faqLd, itemListLd, listHead } from '../lib/head';
+import { toplist, type Zamereni } from '../lib/data';
+
+const { z } = Astro.props as { z: Zamereni };
+const path = `/zamereni/${z.slug}/`, list = toplist([z.slug]), ctx: Ctx = { src: 'z-' + z.slug }, slot = photoSlot(z.slug);
+const first = top(list, { src: ctx.src }, ctx), html = content(z.html, ctx);
+const head = listHead({ path, title: z.seo.title!, desc: z.seo.desc, og: 'z-' + z.slug, type: 'article' });
+---
+<Base head={head} path={path} tail={[...itemListLd(head.title, ctx.list), ...faqLd(html)]}>
+<Fragment set:html={hero({ h1: z.h1, lead: z.lead, badges: [plural(list.length, 'otestovaná seznamka', 'otestované seznamky', 'otestovaných seznamek'), 'Seřazeno podle našeho hodnocení'], photo: photo(slot, z.name, 'sb-hero__img', true), kicker: 'Zaměření', sticker: hasPhoto('st-' + slot) ? slot : 'testujeme', crumbs: [['Seznamky', '/seznamky/'], [z.name, '']] })} />
+<div class="sb-wrap sb-layout sb-layout--wide">
+	<Fragment set:html={focusFilter(path)} />
+	<div class="sb-prose" set:html={first + html} />
+</div>
+<Fragment set:html={ctaBand(ctx.src)} />
+</Base>

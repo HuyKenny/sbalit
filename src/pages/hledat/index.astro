@@ -1,0 +1,16 @@
+---
+// Static search with the look of the WordPress results page. public/hledat.js fills it from /hledat/index.json.
+import Base from '../../layouts/Base.astro';
+import { ctaBand, hero, sticker } from '../../lib/render';
+const head = { title: 'Hledání - Sbalit.cz', robots: 'follow, noindex', meta: [], ld: [] };
+---
+<Base head={head} path="/hledat/" search>
+<Fragment set:html={hero({ h1: 'Hledání', crumbs: [['Hledání', '']] })} />
+<div class="sb-wrap" id="sb-hledat">
+	<div class="sb-grid" aria-live="polite"></div>
+	<nav class="sb-pager" aria-label="Stránkování" hidden></nav>
+	<div class="sb-empty" hidden><Fragment set:html={sticker('testujeme')} /><p>Nic jsme nenašli. Zkuste jiný výraz, nebo se podívejte na <a href="/seznamky/">žebříček seznamek</a>.</p></div>
+	<noscript><p>Hledání potřebuje JavaScript. Podívejte se na <a href="/seznamky/">žebříček seznamek</a> nebo <a href="/blog/">blog</a>.</p></noscript>
+</div>
+<Fragment set:html={ctaBand('x')} />
+</Base>

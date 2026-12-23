@@ -1,0 +1,113 @@
+[
+ {
+  "id": 1,
+  "slug": "seznamovani-a-komunikace",
+  "name": "Seznamování a komunikace",
+  "desc": "",
+  "seo": {
+   "title": "Seznamování a komunikace: jak oslovit a o čem mluvit | Sbalit.cz",
+   "desc": "Jak oslovit ženu, co napsat na seznamce, o čem mluvit na rande a jak získat číslo. Praktické rady o seznamování a komunikaci bez trapných hlášek."
+  }
+ },
+ {
+  "id": 5,
+  "slug": "jak-udrzet-vztah",
+  "name": "Jak udržet vztah",
+  "desc": "",
+  "seo": {
+   "title": "Jak udržet vztah: rady pro dlouhodobé soužití | Sbalit.cz",
+   "desc": "Krize ve vztahu, red flags, toxický partner i romantické nápady. Praktické rady, jak udržet vztah zdravý a spokojený i po letech."
+  }
+ },
+ {
+  "id": 3,
+  "slug": "predehra-a-sex",
+  "name": "Předehra a Sex",
+  "desc": "",
+  "seo": {
+   "title": "Předehra a intimita: rady pro partnery | Sbalit.cz",
+   "desc": "Polibky, dotyky a intimita ve vztahu s důrazem na respekt a souhlas. Věcné rady pro dospělé, jak si blízkost s partnerem užít víc."
+  }
+ },
+ {
+  "id": 18,
+  "slug": "psychologie-vztahu",
+  "name": "Psychologie vztahů",
+  "desc": "Gaslighting, styly připoutání, jazyky lásky, sexuální orientace a další pojmy, které pomáhají porozumět vztahům.",
+  "seo": {}
+ },
+ {
+  "id": 17,
+  "slug": "zasnuby-a-svatba",
+  "name": "Zásnuby a svatba",
+  "desc": "Jak požádat o ruku, zásnubní prsten, plánování svatby, svatební dary, přání a výročí svatby.",
+  "seo": {}
+ },
+ {
+  "id": 8,
+  "slug": "osobni-rozvoj",
+  "name": "Osobní rozvoj",
+  "desc": "",
+  "seo": {
+   "title": "Osobní rozvoj: sebevědomí, cíle a produktivita | Sbalit.cz",
+   "desc": "Jak zvýšit sebevědomí, stanovit si cíle a být produktivnější. Osobní rozvoj, který se projeví ve vztazích, práci i na rande."
+  }
+ },
+ {
+  "id": 4,
+  "slug": "online-seznamovani",
+  "name": "Online seznamování",
+  "desc": "",
+  "seo": {
+   "title": "Online seznamování: tipy pro seznamky a aplikace | Sbalit.cz",
+   "desc": "Jak na seznamky a seznamovací aplikace: profil, první zpráva, falešné profily a bezpečnost. Srovnání Tinderu, Badoo, EliteDate a dalších."
+  }
+ },
+ {
+  "id": 9,
+  "slug": "financni-nezavislost",
+  "name": "Finanční nezavislost",
+  "desc": "",
+  "seo": {
+   "title": "Finanční nezávislost: mzda, daně a investice | Sbalit.cz",
+   "desc": "Kalkulačky čisté mzdy, nemocenské a daně OSVČ, základy investování a spoření. Srozumitelně o penězích a finanční nezávislosti."
+  }
+ },
+ {
+  "id": 6,
+  "slug": "jak-nebyt-kamarad",
+  "name": "Jak nebýt kamarád",
+  "desc": "",
+  "seo": {
+   "title": "Jak se dostat z friendzóny: rady a tipy | Sbalit.cz",
+   "desc": "Když jste pro ni jen kamarád: proč se to děje, jak to poznat a jak z friendzóny vystoupit s respektem a bez manipulace."
+  }
+ },
+ {
+  "id": 7,
+  "slug": "jak-ziskat-zpatky-ex",
+  "name": "Jak získat zpátky ex",
+  "desc": "",
+  "seo": {
+   "title": "Jak získat zpátky ex: co funguje a co ne | Sbalit.cz",
+   "desc": "Má smysl bojovat o bývalou partnerku? Jak se po rozchodu zachovat, kdy dát druhou šanci a kdy je lepší jít dál."
+  }
+ },
+ {
+  "id": 19,
+  "slug": "citaty-a-prani",
+  "name": "Citáty a přání",
+  "desc": "",
+  "seo": {}
+ },
+ {
+  "id": 2,
+  "slug": "pritazliva-osobnost",
+  "name": "Přitažlivá osobnost",
+  "desc": "",
+  "seo": {
+   "title": "Přitažlivá osobnost: jak zaujmout přirozeně | Sbalit.cz",
+   "desc": "Jak působit přitažlivě bez přetvářky: sebevědomí, řeč těla, upravenost a zájem o druhé. Rady, které fungují na rande i v běžném životě."
+  }
+ }
+]

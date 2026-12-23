@@ -1,0 +1,566 @@
+{
+"ai-sm": [
+640,
+427
+],
+"ai-xs": [
+600,
+400
+],
+"ai": [
+1200,
+800
+],
+"aplikace-sm": [
+640,
+427
+],
+"aplikace-xs": [
+600,
+400
+],
+"aplikace": [
+1200,
+800
+],
+"bdsm-sm": [
+800,
+533
+],
+"bdsm-xs": [
+600,
+400
+],
+"bdsm": [
+1600,
+1066
+],
+"bez-registrace-sm": [
+800,
+450
+],
+"bez-registrace-xs": [
+600,
+338
+],
+"bez-registrace": [
+1600,
+900
+],
+"blog-sm": [
+640,
+427
+],
+"blog-xs": [
+600,
+400
+],
+"blog": [
+1200,
+800
+],
+"brno-sm": [
+640,
+427
+],
+"brno-xs": [
+600,
+400
+],
+"brno": [
+1200,
+800
+],
+"ceske-budejovice-sm": [
+800,
+600
+],
+"ceske-budejovice-xs": [
+600,
+450
+],
+"ceske-budejovice": [
+1600,
+1200
+],
+"diskretni-sm": [
+640,
+427
+],
+"diskretni-xs": [
+600,
+400
+],
+"diskretni": [
+1200,
+800
+],
+"eroticka-sm": [
+640,
+360
+],
+"eroticka-xs": [
+600,
+338
+],
+"eroticka": [
+1200,
+675
+],
+"flirt-sm": [
+640,
+427
+],
+"flirt-xs": [
+600,
+400
+],
+"flirt": [
+1200,
+800
+],
+"gay-sm": [
+800,
+533
+],
+"gay-xs": [
+600,
+400
+],
+"gay": [
+1600,
+1066
+],
+"hero-home-sm": [
+450,
+675
+],
+"hero-home-xs": [
+600,
+900
+],
+"hero-home": [
+900,
+1350
+],
+"introverti-sm": [
+640,
+360
+],
+"introverti-xs": [
+600,
+338
+],
+"introverti": [
+1200,
+675
+],
+"karlovy-vary-sm": [
+800,
+600
+],
+"karlovy-vary-xs": [
+600,
+450
+],
+"karlovy-vary": [
+1280,
+960
+],
+"krestanska-sm": [
+640,
+427
+],
+"krestanska-xs": [
+600,
+400
+],
+"krestanska": [
+1200,
+800
+],
+"lesby-sm": [
+640,
+426
+],
+"lesby-xs": [
+600,
+399
+],
+"lesby": [
+1200,
+798
+],
+"luxusni-sm": [
+640,
+427
+],
+"luxusni-xs": [
+600,
+400
+],
+"luxusni": [
+1200,
+800
+],
+"maminky-sm": [
+640,
+427
+],
+"maminky-xs": [
+600,
+400
+],
+"maminky": [
+1200,
+800
+],
+"mesta-sm": [
+800,
+600
+],
+"mesta-xs": [
+600,
+450
+],
+"mesta": [
+1600,
+1200
+],
+"mesto-hory-sm": [
+800,
+534
+],
+"mesto-hory-xs": [
+600,
+400
+],
+"mesto-hory": [
+1280,
+854
+],
+"mesto-kavarna-sm": [
+800,
+533
+],
+"mesto-kavarna-xs": [
+600,
+400
+],
+"mesto-kavarna": [
+1600,
+1066
+],
+"mesto-kopce-sm": [
+800,
+533
+],
+"mesto-kopce-xs": [
+600,
+400
+],
+"mesto-kopce": [
+1600,
+1066
+],
+"mesto-lavicka-sm": [
+800,
+533
+],
+"mesto-lavicka-xs": [
+600,
+400
+],
+"mesto-lavicka": [
+1280,
+853
+],
+"mesto-park-sm": [
+800,
+533
+],
+"mesto-park-xs": [
+600,
+400
+],
+"mesto-park": [
+1600,
+1066
+],
+"mesto-piknik-sm": [
+800,
+534
+],
+"mesto-piknik-xs": [
+600,
+400
+],
+"mesto-piknik": [
+1600,
+1067
+],
+"mesto-ulice-sm": [
+800,
+533
+],
+"mesto-ulice-xs": [
+600,
+400
+],
+"mesto-ulice": [
+1600,
+1066
+],
+"mesto-vecer-sm": [
+800,
+533
+],
+"mesto-vecer-xs": [
+600,
+400
+],
+"mesto-vecer": [
+1600,
+1066
+],
+"milenecke-sm": [
+640,
+481
+],
+"milenecke-xs": [
+600,
+450
+],
+"milenecke": [
+1200,
+901
+],
+"narocne-sm": [
+640,
+427
+],
+"narocne-xs": [
+600,
+400
+],
+"narocne": [
+1200,
+800
+],
+"o-nas-sm": [
+640,
+360
+],
+"o-nas-xs": [
+600,
+338
+],
+"o-nas": [
+1200,
+675
+],
+"olomouc-sm": [
+800,
+533
+],
+"olomouc-xs": [
+600,
+400
+],
+"olomouc": [
+1600,
+1066
+],
+"ostrava-sm": [
+640,
+427
+],
+"ostrava-xs": [
+600,
+400
+],
+"ostrava": [
+1200,
+800
+],
+"plzen-sm": [
+640,
+427
+],
+"plzen-xs": [
+600,
+400
+],
+"plzen": [
+1200,
+800
+],
+"praha-sm": [
+640,
+427
+],
+"praha-xs": [
+600,
+400
+],
+"praha": [
+1200,
+800
+],
+"seniori-sm": [
+640,
+427
+],
+"seniori-xs": [
+600,
+400
+],
+"seniori": [
+1200,
+800
+],
+"seznamky-30-sm": [
+640,
+427
+],
+"seznamky-30-xs": [
+600,
+400
+],
+"seznamky-30": [
+1200,
+800
+],
+"seznamky-50-sm": [
+640,
+427
+],
+"seznamky-50-xs": [
+600,
+400
+],
+"seznamky-50": [
+1200,
+800
+],
+"st-aplikace": [
+158,
+170
+],
+"st-diskretni": [
+186,
+161
+],
+"st-flirt": [
+187,
+145
+],
+"st-luxusni": [
+155,
+182
+],
+"st-seznamky-30": [
+193,
+154
+],
+"st-seznamky-50": [
+144,
+162
+],
+"st-testujeme": [
+171,
+162
+],
+"st-vazny-vztah": [
+187,
+154
+],
+"st-vitez": [
+168,
+175
+],
+"sugar-daddy-sm": [
+800,
+533
+],
+"sugar-daddy-xs": [
+600,
+400
+],
+"sugar-daddy": [
+1600,
+1066
+],
+"vazny-vztah-sm": [
+640,
+427
+],
+"vazny-vztah-xs": [
+600,
+400
+],
+"vazny-vztah": [
+1200,
+800
+],
+"znameni-ohen-sm": [
+640,
+427
+],
+"znameni-ohen-xs": [
+600,
+400
+],
+"znameni-ohen": [
+1200,
+800
+],
+"znameni-sm": [
+640,
+360
+],
+"znameni-voda-sm": [
+640,
+427
+],
+"znameni-voda-xs": [
+600,
+400
+],
+"znameni-voda": [
+1200,
+800
+],
+"znameni-vzduch-sm": [
+640,
+427
+],
+"znameni-vzduch-xs": [
+600,
+400
+],
+"znameni-vzduch": [
+1200,
+801
+],
+"znameni-xs": [
+600,
+338
+],
+"znameni-zeme-sm": [
+640,
+427
+],
+"znameni-zeme-xs": [
+600,
+400
+],
+"znameni-zeme": [
+1200,
+800
+],
+"znameni": [
+1200,
+675
+]
+}

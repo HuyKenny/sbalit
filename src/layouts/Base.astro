@@ -1,0 +1,94 @@
+---
+import css from '../styles/sb.css?raw';
+import cookies from '../styles/cookies.css?raw';
+import cookiesPage from '../styles/cookies-page.css?raw';
+import banner from '../data/html/cookie-banner.html?raw';
+import type { Head } from '../lib/head';
+import { ASSETS, FOCUS, categories, esc, icon, jsonld, logo, photoSrcset } from '../lib/render';
+import { YEAR } from '../lib/data';
+
+interface Props { head: Head; path: string; home?: boolean; cookiePage?: boolean; feeds?: [string, string][]; tail?: unknown[]; search?: boolean }
+const { head, path, home, cookiePage, feeds = [], tail = [], search } = Astro.props;
+const HERO_SIZES = '(max-width: 899px) min(calc(86vw - 32px), 440px), 440px';
+const min = (c: string) => c.replace(/\/\*.*?\*\//gs, '').replace(/\s+/g, ' ').replace(/\s*([{};,>])\s*/g, '$1').replace(/:\s+/g, ':').replaceAll(';}', '}');
+const main = min(css.replaceAll('url(fonts/', `url(${ASSETS}fonts/`));
+const NAV: [string, string][] = [['Žebříček', '/seznamky/'], ['Vážný vztah', '/zamereni/vazny-vztah/'], ['Flirt', '/zamereni/flirt-a-nezavazne/'], ['50+', '/zamereni/seznamky-50/'], ['Aplikace', '/seznamovaci-aplikace/'], ['Znamení', '/znameni/'], ['Blog', '/blog/']];
+const PRO: [string, string][] = [['Seznamky pro seniory', '/seznamka-pro-seniory/'], ['Milenecké seznamky', '/milenecke-seznamky/'], ['Seznamka pro náročné', '/seznamka-pro-narocne/'], ['Křesťanská seznamka', '/krestanska-seznamka/'], ['Seznamka pro lesby', '/seznamka-pro-lesby/'], ['Seznamka pro introverty', '/seznamka-pro-introverty/'], ['Seznamka pro maminky', '/seznamka-pro-maminky/'], ['Gay seznamky', '/gay-seznamka/'], ['Sugar daddy seznamka', '/sugar-daddy-seznamka/'], ['BDSM seznamky', '/bdsm-seznamka/'], ['Seznamka bez registrace', '/seznamka-bez-registrace/'], ['Erotická seznamka', '/eroticka-seznamka/'], ['AI přítelkyně', '/ai-pritelkyne/']];
+const CITY: [string, string][] = [['Seznamka Praha', '/seznamka-praha/'], ['Seznamka Brno', '/seznamka-brno/'], ['Seznamka Ostrava', '/seznamka-ostrava/'], ['Seznamka Plzeň', '/seznamka-plzen/'], ['Všechna města →', '/seznamky-podle-mest/']];
+const STARS: [string, string][] = [['Znamení zvěrokruhu', '/znameni/'], ['Kompatibilita znamení', '/kompatibilita-znameni/'], ['Partnerský horoskop', '/partnersky-horoskop/']];
+const WEB: [string, string][] = [['O nás', '/o-nas/'], ['Jak testujeme', '/jak-testujeme-seznamky/'], ['Blog', '/blog/'], ['Ochrana soukromí', '/ochrana-soukromi/'], ['Zásady cookies', '/zasady-cookies/']];
+const li = (l: [string, string][]) => l.map(([n, u]) => `<li><a href="${u}">${esc(n)}</a></li>`).join('');
+const guide = categories.filter((c) => c.slug !== 'financni-nezavislost').map((c) => [c.name, `/category/${c.slug}/`] as [string, string]);
+const A = 'https://sbalit.cz';
+---
+<!doctype html>
+<html lang="cs" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preload" href={`${ASSETS}fonts/bricolage-cs.woff2`} as="font" type="font/woff2" crossorigin>
+<link rel="preload" href={`${ASSETS}fonts/inter-cs.woff2`} as="font" type="font/woff2" crossorigin>
+{home && <link rel="preload" as="image" href={`${ASSETS}img/hero-home-xs.webp`} imagesrcset={photoSrcset('hero-home')} imagesizes={HERO_SIZES} fetchpriority="high">}
+<meta name="theme-color" content="#fd297b">
+<style is:inline set:html={main} />
+<title set:html={esc(head.title)} />
+{head.desc && <Fragment set:html={`<meta name="description" content="${esc(head.desc)}">\n`} />}
+{head.robots && <meta name="robots" content={head.robots}>}
+{head.canonical && <link rel="canonical" href={head.canonical}>}
+{head.prev && <link rel="prev" href={head.prev}>}
+{head.next && <link rel="next" href={head.next}>}
+<Fragment set:html={head.meta.map(([k, v]) => `<meta ${k.startsWith('twitter') ? 'name' : 'property'}="${k}" content="${esc(v)}">`).join('\n') + '\n' + head.ld.map(jsonld).join('')} />
+<link rel="alternate" type="application/rss+xml" title="Sbalit.cz &raquo; RSS zdroj" href={`${A}/feed/`}>
+{feeds.map(([t, u]) => <link rel="alternate" type="application/rss+xml" title={t} href={A + u}>)}
+<style is:inline set:html={cookies + (cookiePage ? cookiesPage : '')} />
+<link rel="icon" href="/wp-content/uploads/2026/06/sbalit-icon-32x32.png" sizes="32x32">
+<link rel="icon" href="/wp-content/uploads/2026/06/sbalit-icon-270x270.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/wp-content/uploads/2026/06/sbalit-icon-270x270.png">
+</head>
+<body class="sb2">
+<a class="sb-skip" href="#obsah">Přeskočit na obsah</a>
+<header class="sb-header">
+	<div class="sb-wrap sb-header__in">
+		<Fragment set:html={logo()} />
+		<nav class="sb-nav" id="sb-nav" aria-label="Hlavní menu">
+			<ul set:html={NAV.map(([n, u]) => `<li><a href="${u}"${u === path ? ' aria-current="page"' : ''}>${n}</a></li>`).join('')} />
+			<form class="sb-search" role="search" method="get" action="/hledat/">
+				<label class="sb-sr" for="sb-s">Hledat</label>
+				<input id="sb-s" type="search" name="s" placeholder="Hledat seznamku nebo téma…" value="">
+				<button type="submit" aria-label="Hledat"><Fragment set:html={icon('search')} /></button>
+			</form>
+		</nav>
+		<a class="sb-btn sb-btn--sm sb-header__cta" href="/seznamky/">Top seznamky</a>
+		<button class="sb-burger" type="button" aria-controls="sb-nav" aria-expanded="false" aria-label="Menu"><Fragment set:html={icon('menu')} /></button>
+	</div>
+</header>
+<main id="obsah" class="sb-main">
+<slot />
+</main>
+<footer class="sb-footer">
+	<div class="sb-wrap">
+		<div class="sb-footer__top">
+			<div class="sb-footer__brand">
+				<Fragment set:html={logo()} />
+				<p>Nezávislé srovnání seznamek a seznamovacích aplikací v Česku. Seznamky, které doporučujeme, jsme vyzkoušeli na vlastním profilu. U ostatních vycházíme z informací provozovatelů a říkáme to v recenzi.</p>
+				<p class="sb-footer__note">Některé odkazy jsou affiliate: když si přes ně předplatné koupíte, dostaneme provizi. Vás to nic nestojí a na pořadí v žebříčku to nemá vliv. Obsah je určen osobám starším 18 let.</p>
+			</div>
+			<div><p class="sb-footer__h">Podle zaměření</p><ul set:html={li(FOCUS.map((f) => [f[0], f[1]]))} /></div>
+			<div><p class="sb-footer__h">Pro koho</p><ul set:html={li(PRO)} /></div>
+			<div><p class="sb-footer__h">Průvodce randěním</p><ul set:html={li(guide)} /></div>
+			<div>
+				<p class="sb-footer__h">Města</p><ul set:html={li(CITY)} />
+				<p class="sb-footer__h">Znamení a láska</p><ul set:html={li(STARS)} />
+				<p class="sb-footer__h">Sbalit.cz</p><ul set:html={li(WEB)} />
+			</div>
+		</div>
+		<p class="sb-footer__bottom">© {YEAR} Sbalit.cz · Fotografie: Pexels · Ilustrace: Canva</p>
+	</div>
+</footer>
+<Fragment set:html={tail.map(jsonld).join('')} />
+{!cookiePage && <Fragment set:html={banner} />}
+<script is:inline src="/sb.js" defer></script>
+<script is:inline src="/consent.js" defer></script>
+{search && <script is:inline src="/hledat.js" defer></script>}
+</body>
+</html>

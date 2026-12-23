@@ -1,0 +1,28 @@
+# sbalit.cz
+
+Static site (Astro 7) on Cloudflare Pages. Comparison and reviews of Czech dating sites, blog about dating and relationships. Moved 1:1 from WordPress in December 2026.
+
+| What | Where |
+|---|---|
+| Articles, pages, reviews | `src/data/{posts,pages,reviews}/<slug>.json` (HTML + SEO fields + dates) |
+| Categories, focus pages, authors, images | `src/data/*.json` |
+| Affiliate offers behind `/go/<slug>` | `src/data/go.json` (function `functions/go`, fallback in `_redirects`) |
+| Redirects | `src/data/redirects.json` |
+| Templates | `src/components`, `src/layouts/Base.astro`, render helpers `src/lib/render.ts` |
+| Styles, scripts | `src/styles/sb.css`, `public/{sb,consent,hledat}.js` |
+
+- Toplists, review counts, related articles, paging, sitemaps and RSS are computed at build time.
+- Placeholders inside the article HTML: `[toplist cats="14,15" n="5" title="…"]`, `[pocet]`, `[kalkulacka]`.
+- An article with a future `date` stays out of the build; the daily workflow publishes it when it is due.
+- `modified` feeds the visible date, JSON-LD and sitemap `lastmod`. Change it only when the content really changed.
+- Contact details of the cookie policy come from the secret `SBALIT_CONTACT` (JSON), never from the repo.
+
+## Commands
+
+```
+npm run build                        # needs SBALIT_CONTACT in the environment
+node scripts/serve.mjs 8765          # dist/ with redirects and /go/
+node scripts/test-browser.cjs        # consent, GA4, menu, search, calculator, /go/
+python3 scripts/check-parity.py      # against the WordPress snapshot (local backup only)
+gh workflow run build.yml -f mode=quick   # fast deploy of a small fix
+```

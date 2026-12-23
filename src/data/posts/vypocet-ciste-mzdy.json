@@ -1,0 +1,22 @@
+{
+ "id": 438,
+ "path": "/vypocet-ciste-mzdy/",
+ "slug": "vypocet-ciste-mzdy",
+ "title": "Výpočet čisté mzdy 2026: kalkulačka a základní údaje",
+ "date": "2024-01-10T09:46:39",
+ "modified": "2026-10-04T13:18:13",
+ "excerpt": "Výpočet čisté mzdy 2026: kalkulačka převede hrubou mzdu na čistou. Sazby daně 15 a 23 %, průměrná mzda 48 967 Kč, minimální mzda 22 400 Kč a další údaje.",
+ "excerptAuto": false,
+ "seo": {
+  "title": "Výpočet čisté mzdy 2026: kalkulačka | Sbalit.cz",
+  "desc": "Výpočet čisté mzdy 2026: kalkulačka z hrubé mzdy na čistou se slevami a bonusem na dítě. Sazby daně, průměrná mzda 48 967 Kč a minimální mzda 22 400 Kč.",
+  "kw": "výpočet čisté mzdy"
+ },
+ "media": 439,
+ "html": "<p><strong>Výpočet čisté mzdy pro rok 2026</strong> uděláte v kalkulačce níže: zadejte hrubou mzdu, počet dětí a slevy na dani a uvidíte, kolik dostanete na účet, kolik odvedete na dani a pojištění a kolik za vás celkem zaplatí zaměstnavatel. Základní sazba daně je 15 % z hrubé mzdy, nad 36násobkem průměrné mzdy 23 %.</p>\n<div style=\"width: 100%; min-height: 1148px;\" data-calc=\"mzda-2026\"></div>\n<p>&nbsp;</p>\n<style>.kurzycalc{--kc-font-size:18px;--kc-font-family:Arial, sans-serif;--kc-color-scheme:#000000;--kc-head-color:#ffffff;}</style>\n<p><script async charset=\"utf-8\" src=\"https://data.kurzy.cz/kalkulacka/mzda-2026-api.js\"></script></p>\n<h2 id=\"co-kalkulacka-ciste-mzdy-umi\">Co kalkulačka čisté mzdy umí</h2>\n<p>Výpočet čisté mzdy pro rok 2026 vychází ze zákona o daních z příjmů. Kalkulačka nabízí základní výpočet se standardními slevami na dani i rozšířený výpočet, který zohlední odpočty od základu daně.</p>\n<ul>\n<li>převod hrubé mzdy na čistou,</li>\n<li>výpočet celkových mzdových nákladů zaměstnavatele,</li>\n<li>přehled, kolik z hrubé mzdy spotřebuje daň a pojistné,</li>\n<li>nárok na daňový bonus na dítě a vliv slev a odpočtů na výslednou daň.</li>\n</ul>\n<p>Pokud výsledná daň vyjde záporná díky daňovému zvýhodnění na děti, stát vám rozdíl vyplatí jako daňový bonus.</p>\n<h2 id=\"zakladni-udaje-o-mzde-v-roce-2026\">Základní údaje o mzdě v roce 2026</h2>\n<div class=\"sbalit-tabulka-wrap\">\n<table class=\"sbalit-tabulka sbalit-tabulka--pairs\">\n<thead>\n<tr>\n<th>Údaj</th>\n<th>Rok 2026</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td data-label=\"Údaj\">Sazba daně z příjmů</td>\n<td data-label=\"Rok 2026\">15 % (z hrubé mzdy, superhrubá mzda zrušena od roku 2021)</td>\n</tr>\n<tr>\n<td data-label=\"Údaj\">Vyšší sazba daně 23 %</td>\n<td data-label=\"Rok 2026\">z příjmů nad 36násobek průměrné mzdy, tj. nad 1 762 812 Kč ročně</td>\n</tr>\n<tr>\n<td data-label=\"Údaj\">Průměrná mzda pro účely pojištění</td>\n<td data-label=\"Rok 2026\">48 967 Kč</td>\n</tr>\n<tr>\n<td data-label=\"Údaj\">Maximální vyměřovací základ pro sociální pojištění</td>\n<td data-label=\"Rok 2026\">48násobek průměrné mzdy, tj. 2 350 416 Kč</td>\n</tr>\n<tr>\n<td data-label=\"Údaj\">Maximální vyměřovací základ pro zdravotní pojištění</td>\n<td data-label=\"Rok 2026\">není stanoven</td>\n</tr>\n<tr>\n<td data-label=\"Údaj\">Minimální mzda</td>\n<td data-label=\"Rok 2026\">22 400 Kč měsíčně (134,40 Kč za hodinu)</td>\n</tr>\n</tbody>\n</table>\n</div>\n<h2 id=\"dalsi-kalkulacky\">Další kalkulačky</h2>\n<p>Pokud pracujete na dohodu o provedení práce nebo dohodu o pracovní činnosti, platí pro ně zvláštní pravidla. V případě pracovní neschopnosti se hodí <a href=\"/vypocet-nemocenske/\">výpočet nemocenské</a>, podnikatelům <a href=\"/vypocet-dane-pro-osvc-danova-kalkulacka/\">daňová kalkulačka pro OSVČ</a>. A pokud chcete část výplaty chránit před inflací, přečtěte si, <a href=\"/jak-investovat-kompletni-pruvodce-pro-zacinajici-investory/\">jak začít investovat</a>.</p>\n<p><em>Výsledky kalkulačky jsou orientační. Rozhodující jsou platné zákony.</em></p>\n<div class=\"sbalit-promo-box\">\n<p class=\"sbalit-promo-title\">Výplata spočítaná, co rande?</p>\n<p>Nemusí být drahé. Tipy najdete v článku <a href=\"/kam-na-rande-v-praze/\">kam na rande v Praze</a>, a pokud protějšek teprve hledáte, podívejte se na <a href=\"/seznamky/\">srovnání všech seznamek</a>.</p>\n</div>\n",
+ "cats": [
+  "financni-nezavislost"
+ ],
+ "min": 1,
+ "minSeo": 1
+}

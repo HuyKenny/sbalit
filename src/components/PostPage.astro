@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import { authorBox, avatar, content, crumbs, datum, esc, icon, partnerBox, postCard, reading, sticker, thumb, toc, top, type Ctx } from '../lib/render';
+import { entryHead, faqLd, itemListLd } from '../lib/head';
+import { author, category, inCategory, iso, toplist, type Post } from '../lib/data';
+
+const { p } = Astro.props as { p: Post };
+const ctx: Ctx = { src: 'b-' + p.slug.slice(0, 30).replace(/-+$/, '') }, html = content(p.html, ctx), index = toc(html, 4), cat = category(p.cats[0]);
+const best = top(toplist([], 3), { src: ctx.src, compact: true }, ctx), related = inCategory(cat.slug).filter((x) => x.id !== p.id).slice(0, 3);
+const by = author(p.author), head = entryHead(p, 'post');
+---
+<Base head={head} path={p.path} tail={[...itemListLd(head.title, ctx.list), ...faqLd(html)]}>
+<article class="sb-article">
+	<header class="sb-ahead">
+		<div class="sb-wrap sb-wrap--narrow">
+			<Fragment set:html={crumbs([['Blog', '/blog/'], [cat.name, `/category/${cat.slug}/`], [p.title, '']])} />
+			<a class="sb-chip" href={`/category/${cat.slug}/`}>{cat.name}</a>
+			<h1 set:html={esc(p.title)} />
+			{!p.excerptAuto && <p class="sb-ahead__lead">{p.excerpt}</p>}
+			<p class="sb-ahead__meta">
+				<Fragment set:html={avatar(by, 32, '', 'sb-ahead__av')} />
+				<span>{by.name}</span>
+				<span>Aktualizováno <time datetime={iso(p.modified)}>{datum(p.modified)}</time></span>
+				<span set:html={reading(p.min)} />
+			</p>
+		</div>
+	</header>
+	{p.media && <figure class="sb-wrap sb-wrap--mid sb-afig" set:html={thumb(p.media, 'large', { cls: 'skip-lazy', loading: 'eager', extra: ' fetchpriority="high" data-no-lazy="1"', sizes: '(max-width: 900px) 100vw, 900px' })} />}
+	<div class="sb-wrap sb-wrap--narrow">
+		{index && <details class="sb-toc-m" open><summary>Obsah článku</summary><Fragment set:html={index} /></details>}
+		<div class="sb-prose" set:html={html} />
+		<section class="sb-inline-top">
+			<p class="sb-inline-top__h"><Fragment set:html={sticker('vitez', '', 'sb-inline-top__st')} />Nejlépe hodnocené seznamky</p>
+			<Fragment set:html={best} />
+		</section>
+		<Fragment set:html={partnerBox(p.slug)} />
+		<Fragment set:html={authorBox(by)} />
+	</div>
+</article>
+{related.length > 0 && <section class="sb-wrap sb-related">
+	<h2 class="sb-h2">Mohlo by vás zajímat</h2>
+	<div class="sb-grid" set:html={related.map((x) => postCard(x)).join('')} />
+</section>}
+</Base>

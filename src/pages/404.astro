@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import { focusFilter, icon, sticker } from '../lib/render';
+const head = { title: 'Page Not Found - Sbalit.cz', robots: 'follow, noindex', meta: [], ld: [] };
+---
+<Base head={head} path="/404/">
+<section class="sb-hero sb-404">
+	<div class="sb-wrap sb-wrap--narrow">
+		<Fragment set:html={sticker('diskretni', '', 'sb-404__st')} />
+		<p class="sb-kicker">Chyba 404</p>
+		<h1>Tahle stránka nám dala košem</h1>
+		<p class="sb-hero__lead">Hledanou stránku jsme nenašli. Možná se přesunula, nebo jste narazili na starý odkaz.</p>
+		<p><a class="sb-btn" href="/seznamky/">Zobrazit žebříček seznamek<Fragment set:html={icon('arrow')} /></a></p>
+		<Fragment set:html={focusFilter('', 'sb-filter sb-filter--center')} />
+	</div>
+</section>
+</Base>

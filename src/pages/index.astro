@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+import { FOCUS, content, ctaBand, datum, esc, fillCount, icon, logoUrl, num, photo, sticker, type Ctx } from '../lib/render';
+import { entryHead, faqLd, itemListLd } from '../lib/head';
+import { YEAR, page, toplist } from '../lib/data';
+
+const p = page('/'), ctx: Ctx = { src: 'home' }, html = content(p.html, ctx), n = toplist().length, r = toplist([], 1)[0], head = entryHead(p, 'page');
+const SIZES = '(max-width: 899px) min(calc(86vw - 32px), 440px), 440px';
+---
+<Base head={head} path="/" home tail={[...itemListLd(head.title, ctx.list), ...faqLd(html)]}>
+<section class="sb-hero sb-hero--home">
+	<div class="sb-wrap sb-hero__in">
+		<div class="sb-hero__text">
+			<p class="sb-kicker"><Fragment set:html={icon('heart')} /> Srovnání seznamek {YEAR}</p>
+			<h1 set:html={fillCount(p.hero.h1)} />
+			<p class="sb-hero__lead" set:html={fillCount(p.hero.lead)} />
+			<p class="sb-pick__label">Co hledáte?</p>
+			<ul class="sb-pick" set:html={FOCUS.slice(0, 6).map((f) => `<li><a href="${f[1]}">${sticker(f[2], '', 'sb-pick__st')}<span>${f[0]}</span></a></li>`).join('\n')} />
+			<ul class="sb-badges" set:html={[`${n} otestovaných seznamek`, 'Nezávislé hodnocení', `Aktualizováno ${datum(p.modified)}`].map((b) => `<li>${icon('check')}${b}</li>`).join('\n')} />
+		</div>
+		<div class="sb-hero__media">
+			<div class="sb-hero__blob" set:html={photo('hero-home', 'Smějící se pár na rande v podzimním parku', 'sb-hero__img', true, SIZES)} />
+			<Fragment set:html={sticker('vazny-vztah', '', 'sb-hero__sticker')} />
+			<a class="sb-float sb-float--top" href={r.path}>
+				<img src={logoUrl(r)} alt="" width="44" height="44">
+				<span><small>Vítěz {YEAR}</small><b>{r.title}</b></span>
+				<em set:html={icon('star') + esc(num(r.rating))} />
+			</a>
+			<p class="sb-float sb-float--count"><b>{n}</b> seznamek<br>v testu</p>
+		</div>
+	</div>
+</section>
+<div class="sb-wrap sb-layout sb-layout--wide">
+	<div class="sb-prose sb-prose--home" set:html={html} />
+</div>
+<Fragment set:html={ctaBand('home')} />
+</Base>

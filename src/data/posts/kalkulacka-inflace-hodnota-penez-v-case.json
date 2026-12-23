@@ -1,0 +1,22 @@
+{
+ "id": 428,
+ "path": "/kalkulacka-inflace-hodnota-penez-v-case/",
+ "slug": "kalkulacka-inflace-hodnota-penez-v-case",
+ "title": "Kalkulačka inflace: hodnota peněz v čase od roku 1954",
+ "date": "2022-02-14T09:31:49",
+ "modified": "2026-10-04T13:18:10",
+ "excerpt": "Kalkulačka inflace spočítá budoucí hodnotu peněz při zvolené inflaci i dopad historické inflace podle ČSÚ od roku 1954. Zjistěte, kolik ztrácí vaše úspory.",
+ "excerptAuto": false,
+ "seo": {
+  "title": "Kalkulačka inflace: hodnota peněz v čase | Sbalit.cz",
+  "desc": "Kalkulačka inflace: spočítejte budoucí hodnotu peněz při zvolené inflaci i dopad historické inflace podle ČSÚ od roku 1954. Návod a jak výpočet funguje.",
+  "kw": "kalkulačka inflace"
+ },
+ "media": 429,
+ "html": "<p><strong>Kalkulačka inflace</strong> vám ukáže, jakou hodnotu budou mít vaše peníze v budoucnu, nebo kolik koruny skutečně „vážily“ v minulosti. Stačí zadat částku, období a očekávanou roční inflaci, případně zvolit historickou inflaci podle údajů ČSÚ od roku 1954 do současnosti.</p>\n<div style=\"width: 100%; min-height: 373px;\" data-calc=\"inflace_budouci\"></div>\n<p>&nbsp;</p>\n<style>.kurzycalc{--kc-font-size:18px;--kc-font-family:Arial, sans-serif;--kc-color-scheme:#000000;--kc-head-color:#ffffff;}</style>\n<p><script async charset=\"utf-8\" src=\"https://data.kurzy.cz/kalkulacka/inflace_budouci-api.js\"></script></p>\n<h2 id=\"jak-kalkulacku-inflace-pouzit\">Jak kalkulačku inflace použít</h2>\n<h3 id=\"budouci-hodnota-penez\">Budoucí hodnota peněz</h3>\n<p>Jakou hodnotu bude mít váš kapitál v příštích letech, pokud se meziroční inflace ustálí na určité úrovni? Vyplňte aktuální rok, částku, kterou chcete zkoumat, cílové období a do pole „budoucí inflace“ zadejte očekávanou roční inflaci.</p>\n<h3 id=\"dopad-historicke-inflace\">Dopad historické inflace</h3>\n<p>Jakou hodnotu měly vaše peníze v minulosti? Zadejte období, které vás zajímá (od roku 1954 do současnosti), počáteční částku a vyberte možnost „inflace dle údajů ČSÚ“.</p>\n<h2 id=\"jak-kalkulacka-pocita\">Jak kalkulačka počítá</h2>\n<p>Kalkulačka sleduje, jak se měnila kupní síla české koruny. Pro roky 1954 až 1989 používá odhadovanou roční inflaci 3,3 %, od roku 1989 vychází z údajů Českého statistického úřadu o meziroční inflaci.</p>\n<p>Zjistíte, kolik byste dnes museli zaplatit za zboží, které dříve stálo například tisíc korun. Výpočet můžete udělat i opačně a zjistit, kolik korun bylo v minulosti potřeba na nákup stejného množství zboží, za které dnes platíte víc. Kalkulačka vám zároveň ukáže průměrnou roční míru inflace za vybrané období.</p>\n<h2 id=\"proc-na-inflaci-zalezi\">Proč na inflaci záleží</h2>\n<p>Peníze, které leží na účtu s nižším úrokem, než je inflace, každý rok ztrácejí hodnotu, i když částka na výpisu zůstává stejná. Proto má smysl úspory zhodnocovat. Jak na to, rozebíráme v článcích <a href=\"/proc-zacit-investovat/\">proč začít investovat</a> a <a href=\"/jak-investovat-kompletni-pruvodce-pro-zacinajici-investory/\">jak začít investovat</a>. Kolik si můžete měsíčně odložit, zjistíte ve <a href=\"/vypocet-ciste-mzdy/\">výpočtu čisté mzdy</a>.</p>\n<p><em>Výsledky jsou orientační a slouží pro informaci.</em></p>\n<div class=\"sbalit-promo-box\">\n<p class=\"sbalit-promo-title\">Některé věci inflace neznehodnotí</p>\n<p>Třeba dobrý vztah. Pokud partnera teprve hledáte, podívejte se na <a href=\"/zamereni/vazny-vztah/\">seznamky pro vážný vztah</a> nebo na naši <a href=\"/seznamka/elitedate/\">recenzi EliteDate</a>.</p>\n</div>\n",
+ "cats": [
+  "financni-nezavislost"
+ ],
+ "min": 1,
+ "minSeo": 1
+}

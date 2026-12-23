@@ -1,0 +1,70 @@
+---
+import Base from '../layouts/Base.astro';
+import { authorBox, content, crumbs, cta, datum, esc, icon, logoUrl, num, partnerBox, ring, toc, top, type Ctx } from '../lib/render';
+import { faqLd, reviewHead } from '../lib/head';
+import { YEAR, toplist, zamereni, type Review } from '../lib/data';
+
+const { r } = Astro.props as { r: Review };
+const place = 'r-' + r.slug, html = content(r.html, { src: place }), index = toc(html), l = logoUrl(r), n = esc(r.title);
+const alt = top(toplist(r.cats, 3, r.id), { src: place + '-alt', compact: true }), partner = partnerBox(r.slug);
+const BARS = ['Důvěryhodnost a bezpečnost', 'Profily a funkce', 'Cena a předplatné', 'Zákaznická podpora'];
+---
+<Base head={reviewHead(r)} path={r.path} tail={faqLd(html)}>
+<section class="sb-rhero">
+	<div class="sb-wrap">
+		<Fragment set:html={crumbs([['Seznamky', '/seznamky/'], [r.title, '']])} />
+		<div class="sb-rhero__grid">
+			<div class="sb-rhero__id">
+				<div class="sb-rhero__logo" set:html={l ? `<img src="${l}" alt="${n} logo" width="160" height="160" data-no-lazy="1" class="skip-lazy">` : ''} />
+				<div>
+					<p class="sb-kicker">Recenze · aktualizováno {datum(r.modified)}</p>
+					<h1>{r.title} recenze {YEAR}</h1>
+					{r.cats.length > 0 && <p class="sb-chips" set:html={r.cats.map((c) => `<a class="sb-chip" href="/zamereni/${c}/">${esc(zamereni.find((z) => z.slug === c)!.name)}</a>`).join('')} />}
+					<p class="sb-rhero__desc">{r.desc}</p>
+				</div>
+			</div>
+			<div class="sb-rhero__score">
+				<Fragment set:html={ring(r.rating, 'lg')} />
+				<ul class="sb-bars" set:html={r.ratings.map((v, i) => v ? `<li><span>${BARS[i]}</span><b>${num(v)}</b><i style="--w:${Math.round(v * 100) / 10}%"></i></li>` : '').join('')} />
+			</div>
+		</div>
+		<div class="sb-rhero__cta" id="sb-hero-cta">
+			<div class="sb-rhero__facts" set:html={(r.price ? `<p><small>Cena</small><b>${esc(r.price)}</b></p>` : '') + r.facts.map((f) => `<p><small>${icon('check')}</small><b>${esc(f)}</b></p>`).join('')} />
+			<Fragment set:html={cta(r, place + '-hero', '', 'sb-btn sb-btn--lg')} />
+		</div>
+	</div>
+</section>
+<div class="sb-wrap sb-review">
+	<article class="sb-review__main">
+		{(r.pros.length > 0 || r.cons.length > 0) && <div class="sb-pc">
+			<div class="sb-pc__col sb-pc__col--pro"><p class="sb-pc__h">Co se nám líbí</p><ul set:html={r.pros.map((x) => `<li>${icon('check')}${esc(x)}</li>`).join('')} /></div>
+			<div class="sb-pc__col sb-pc__col--con"><p class="sb-pc__h">Na co si dát pozor</p><ul set:html={r.cons.map((x) => `<li>${icon('x')}${esc(x)}</li>`).join('')} /></div>
+		</div>}
+		{index && <details class="sb-toc-m"><summary>Obsah recenze</summary><Fragment set:html={index} /></details>}
+		<div class="sb-prose sb-prose--review" set:html={html} />
+		<Fragment set:html={authorBox()} />
+	</article>
+	<aside class="sb-review__side">
+		<div class="sb-sidecard">
+			<div class="sb-sidecard__head">
+				{l && <img src={l} alt="" width="56" height="56" loading="lazy">}
+				<p><b>{r.title}</b><span set:html={`${icon('star')}${num(r.rating)}/10`} /></p>
+			</div>
+			{r.price && <p class="sb-sidecard__price">{r.price}</p>}
+			<Fragment set:html={cta(r, place + '-side')} />
+			<p class="sb-sidecard__note"><Fragment set:html={icon('shield')} />Registrace zdarma, bez závazku</p>
+		</div>
+		<Fragment set:html={index} />
+	</aside>
+</div>
+{partner && <div class="sb-wrap" set:html={partner} />}
+{alt && <section class="sb-wrap sb-alt">
+	<h2 class="sb-h2">Alternativy k {r.title}</h2>
+	<Fragment set:html={alt} />
+</section>}
+<div class="sb-sticky" data-sb-sticky hidden>
+	{l && <img src={l} alt="" width="40" height="40" loading="lazy">}
+	<p><b>{r.title}</b><span set:html={`${icon('star')}${num(r.rating)}/10 · ${esc(r.price)}`} /></p>
+	<Fragment set:html={cta(r, place + '-sticky', 'Vyzkoušet', 'sb-btn sb-btn--sm')} />
+</div>
+</Base>

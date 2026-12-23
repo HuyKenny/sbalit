@@ -1,0 +1,70 @@
+name: build-deploy
+
+# Static site → Cloudflare Pages (project "sbalit").
+#   push     = secret scan + build + checks + production deploy
+#   quick    = small fixes (CSS/JS/text): build + checks + deploy, no secret scan
+#   schedule = daily 8:00: publishes articles whose date has come; skips the build when nothing is due
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md']
+  schedule:
+    - cron: '3 7 * * *' # 8:03 CET / 9:03 CEST
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'quick = jen build a deploy · full = i kontrola tajemství'
+        type: choice
+        options: [quick, full]
+        default: quick
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+env:
+  MODE: ${{ github.event_name == 'schedule' && 'daily' || inputs.mode || 'full' }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: ${{ (github.event_name == 'push' || inputs.mode == 'full') && 0 || 1 }}
+      - name: Anything to publish today?
+        id: due
+        run: |
+          if [ "$MODE" != daily ] || node scripts/due.mjs; then echo "go=1" >> "$GITHUB_OUTPUT"; fi
+      - name: Secret scan (gitleaks)
+        if: ${{ env.MODE == 'full' }}
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/setup-node@v4
+        if: ${{ steps.due.outputs.go }}
+        with:
+          node-version: 22
+          cache: npm
+      - if: ${{ steps.due.outputs.go }}
+        run: npm ci --no-audit --no-fund
+      - name: Build + checks
+        if: ${{ steps.due.outputs.go }}
+        env:
+          SBALIT_CONTACT: ${{ secrets.SBALIT_CONTACT }}
+        run: |
+          node scripts/build-static.mjs
+          npx astro build
+          node scripts/check-dist.mjs
+      - name: Deploy to Cloudflare Pages
+        if: ${{ steps.due.outputs.go }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx wrangler pages project list | grep -qw sbalit || npx wrangler pages project create sbalit --production-branch=main
+          npx wrangler pages deploy dist --project-name=sbalit --branch=main --commit-hash=$(git rev-parse HEAD) --commit-dirty=true

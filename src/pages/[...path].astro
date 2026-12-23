@@ -1,0 +1,20 @@
+---
+import Archive from '../components/Archive.astro';
+import PagePage from '../components/PagePage.astro';
+import PostPage from '../components/PostPage.astro';
+import ReviewPage from '../components/ReviewPage.astro';
+import ZamereniPage from '../components/ZamereniPage.astro';
+import { categories, inCategory, pages, posts, reviews, zamereni } from '../lib/data';
+
+export function getStaticPaths() {
+	const at = (path: string, props: Record<string, unknown>) => ({ params: { path: path.replace(/^\/|\/$/g, '') }, props });
+	const paged = (base: string, n: number, slug = '') => Array.from({ length: Math.ceil(n / 12) }, (_, i) => at(i ? `${base}page/${i + 1}/` : base, { kind: 'archive', slug, no: i + 1 }));
+	return [
+		...posts.map((p) => at(p.path, { kind: 'post', p })), ...pages.filter((p) => p.path !== '/' && p.path !== '/blog/').map((p) => at(p.path, { kind: 'page', p })),
+		...reviews.map((r) => at(r.path, { kind: 'review', r })), ...zamereni.map((z) => at(`/zamereni/${z.slug}/`, { kind: 'zamereni', z })),
+		...paged('/blog/', posts.length), ...categories.flatMap((c) => paged(`/category/${c.slug}/`, inCategory(c.slug).length, c.slug)),
+	];
+}
+const { kind, ...x } = Astro.props as any;
+---
+{kind === 'post' && <PostPage p={x.p} />}{kind === 'page' && <PagePage p={x.p} />}{kind === 'review' && <ReviewPage r={x.r} />}{kind === 'zamereni' && <ZamereniPage z={x.z} />}{kind === 'archive' && <Archive slug={x.slug} no={x.no} />}

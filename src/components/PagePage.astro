@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import banner from '../data/html/cookie-banner.html?raw';
+import { authorBox, content, ctaBand, datum, fillCount, focusFilter, hero, partnerBox, photo, photoSlot, type Ctx } from '../lib/render';
+import { entryHead, faqLd, itemListLd } from '../lib/head';
+import { type Page } from '../lib/data';
+import { contact } from '../lib/site';
+
+const { p } = Astro.props as { p: Page };
+const legal = ['ochrana-soukromi', 'zasady-cookies'].includes(p.slug), rank = p.slug === 'seznamky', cookiePage = p.slug === 'zasady-cookies';
+const ctx: Ctx = { src: p.slug.slice(0, 30).replace(/-+$/, '') }; let html = content(contact(p.html), ctx);
+if (cookiePage) html = html.replace('id="cmplz-manage-consent-container"></div>', 'id="cmplz-manage-consent-container">' + /<!-- categories start -->[\s\S]*<!-- categories end -->/.exec(banner)![0] + '</div>');
+const head = entryHead(p, 'page');
+const calc = p.html.includes('[kalkulacka]') ? [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Kalkulačka kompatibility znamení', url: `https://sbalit.cz${p.path}`, applicationCategory: 'LifestyleApplication', operatingSystem: 'Any', inLanguage: 'cs', offers: { '@type': 'Offer', price: '0', priceCurrency: 'CZK' } }] : [];
+---
+<Base head={head} path={p.path} cookiePage={cookiePage} tail={[...itemListLd(head.title, ctx.list), ...faqLd(html), ...calc]}>
+<Fragment set:html={hero({ h1: fillCount(p.hero.h1), lead: fillCount(p.hero.lead), badges: p.hero.badges.map(fillCount), photo: legal ? '' : photo(photoSlot(p.slug), p.title, 'sb-hero__img', true), kicker: legal ? '' : `Aktualizováno ${datum(p.modified)}`, sticker: legal ? '' : 'testujeme', crumbs: [[p.title, '']] })} />
+<div class={`sb-wrap sb-layout${legal ? '' : ' sb-layout--wide'}`}>
+	{rank && <Fragment set:html={focusFilter()} />}
+	<div class="sb-prose" set:html={html} />
+	{!legal && <div class="sb-prose" set:html={partnerBox(p.slug)} />}
+	{!legal && !['o-nas', 'jak-testujeme-seznamky'].includes(p.slug) && <div class="sb-prose" set:html={authorBox()} />}
+</div>
+{!legal && <Fragment set:html={ctaBand(ctx.src)} />}
+</Base>
