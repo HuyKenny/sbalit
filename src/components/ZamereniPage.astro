@@ -10,7 +10,7 @@ const first = top(list, { src: ctx.src }, ctx), html = content(z.html, ctx);
 const head = listHead({ path, title: z.seo.title!, desc: z.seo.desc, og: 'z-' + z.slug, type: 'article' });
 ---
 <Base head={head} path={path} tail={[...itemListLd(head.title, ctx.list), ...faqLd(html)]}>
-<Fragment set:html={hero({ h1: z.h1, lead: z.lead, badges: [plural(list.length, 'otestovaná seznamka', 'otestované seznamky', 'otestovaných seznamek'), 'Seřazeno podle našeho hodnocení'], photo: photo(slot, z.name, 'sb-hero__img', true), kicker: 'Zaměření', sticker: hasPhoto('st-' + slot) ? slot : 'testujeme', crumbs: [['Seznamky', '/seznamky/'], [z.name, '']] })} />
+<Fragment set:html={hero({ h1: z.h1, lead: z.lead, badges: [plural(list.length, 'recenze seznamky', 'recenze seznamek', 'recenzí seznamek'), 'Seřazeno podle našeho hodnocení'], photo: photo(slot, z.name, 'sb-hero__img', true), kicker: 'Zaměření', sticker: hasPhoto('st-' + slot) ? slot : 'testujeme', crumbs: [['Seznamky', '/seznamky/'], [z.name, '']] })} />
 <div class="sb-wrap sb-layout sb-layout--wide">
 	<Fragment set:html={focusFilter(path)} />
 	<div class="sb-prose" set:html={first + html} />

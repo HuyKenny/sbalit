@@ -13,10 +13,10 @@ const HERO_SIZES = '(max-width: 899px) min(calc(86vw - 32px), 440px), 440px';
 const min = (c: string) => c.replace(/\/\*.*?\*\//gs, '').replace(/\s+/g, ' ').replace(/\s*([{};,>])\s*/g, '$1').replace(/:\s+/g, ':').replaceAll(';}', '}');
 const main = min(css.replaceAll('url(fonts/', `url(${ASSETS}fonts/`));
 const NAV: [string, string][] = [['Žebříček', '/seznamky/'], ['Vážný vztah', '/zamereni/vazny-vztah/'], ['Flirt', '/zamereni/flirt-a-nezavazne/'], ['50+', '/zamereni/seznamky-50/'], ['Aplikace', '/seznamovaci-aplikace/'], ['Znamení', '/znameni/'], ['Blog', '/blog/']];
-const PRO: [string, string][] = [['Seznamky pro seniory', '/seznamka-pro-seniory/'], ['Milenecké seznamky', '/milenecke-seznamky/'], ['Seznamka pro náročné', '/seznamka-pro-narocne/'], ['Křesťanská seznamka', '/krestanska-seznamka/'], ['Seznamka pro lesby', '/seznamka-pro-lesby/'], ['Seznamka pro introverty', '/seznamka-pro-introverty/'], ['Seznamka pro maminky', '/seznamka-pro-maminky/'], ['Gay seznamky', '/gay-seznamka/'], ['Sugar daddy seznamka', '/sugar-daddy-seznamka/'], ['BDSM seznamky', '/bdsm-seznamka/'], ['Seznamka bez registrace', '/seznamka-bez-registrace/'], ['Erotická seznamka', '/eroticka-seznamka/'], ['AI přítelkyně', '/ai-pritelkyne/']];
-const CITY: [string, string][] = [['Seznamka Praha', '/seznamka-praha/'], ['Seznamka Brno', '/seznamka-brno/'], ['Seznamka Ostrava', '/seznamka-ostrava/'], ['Seznamka Plzeň', '/seznamka-plzen/'], ['Všechna města →', '/seznamky-podle-mest/']];
+const PRO: [string, string][] = [['Seznamky pro seniory', '/seznamka-pro-seniory/'], ['Křesťanská seznamka', '/krestanska-seznamka/'], ['Seznamka pro lesby', '/seznamka-pro-lesby/'], ['Seznamka pro introverty', '/seznamka-pro-introverty/'], ['Gay seznamky', '/gay-seznamka/'], ['Sugar daddy seznamka', '/sugar-daddy-seznamka/'], ['BDSM seznamky', '/bdsm-seznamka/'], ['Seznamka bez registrace', '/seznamka-bez-registrace/'], ['Erotická seznamka', '/eroticka-seznamka/'], ['AI přítelkyně', '/ai-pritelkyne/']];
+const CITY: [string, string][] = [['Žebříček a recenze seznamek', '/seznamky/'], ['Seznamka zdarma', '/seznamka-zdarma/'], ['Seznamky podle měst a krajů', '/seznamky-podle-mest/']];
 const STARS: [string, string][] = [['Znamení zvěrokruhu', '/znameni/'], ['Kompatibilita znamení', '/kompatibilita-znameni/'], ['Partnerský horoskop', '/partnersky-horoskop/']];
-const WEB: [string, string][] = [['O nás', '/o-nas/'], ['Jak testujeme', '/jak-testujeme-seznamky/'], ['Blog', '/blog/'], ['Ochrana soukromí', '/ochrana-soukromi/'], ['Zásady cookies', '/zasady-cookies/']];
+const WEB: [string, string][] = [['O nás', '/o-nas/'], ['Jak hodnotíme', '/jak-testujeme-seznamky/'], ['Blog', '/blog/'], ['Ochrana soukromí', '/ochrana-soukromi/'], ['Zásady cookies', '/zasady-cookies/']];
 const li = (l: [string, string][]) => l.map(([n, u]) => `<li><a href="${u}">${esc(n)}</a></li>`).join('');
 const guide = categories.filter((c) => c.slug !== 'financni-nezavislost').map((c) => [c.name, `/category/${c.slug}/`] as [string, string]);
 const A = 'https://sbalit.cz';
@@ -70,14 +70,14 @@ const A = 'https://sbalit.cz';
 		<div class="sb-footer__top">
 			<div class="sb-footer__brand">
 				<Fragment set:html={logo()} />
-				<p>Nezávislé srovnání seznamek a seznamovacích aplikací v Česku. Seznamky, které doporučujeme, jsme vyzkoušeli na vlastním profilu. U ostatních vycházíme z informací provozovatelů a říkáme to v recenzi.</p>
+				<p>Nezávislé srovnání seznamek a seznamovacích aplikací v Česku. Část služeb jsme používali na vlastním profilu, u ostatních vycházíme z informací provozovatelů a říkáme to v recenzi.</p>
 				<p class="sb-footer__note">Některé odkazy jsou affiliate: když si přes ně předplatné koupíte, dostaneme provizi. Vás to nic nestojí a na pořadí v žebříčku to nemá vliv. Obsah je určen osobám starším 18 let.</p>
 			</div>
 			<div><p class="sb-footer__h">Podle zaměření</p><ul set:html={li(FOCUS.map((f) => [f[0], f[1]]))} /></div>
 			<div><p class="sb-footer__h">Pro koho</p><ul set:html={li(PRO)} /></div>
 			<div><p class="sb-footer__h">Průvodce randěním</p><ul set:html={li(guide)} /></div>
 			<div>
-				<p class="sb-footer__h">Města</p><ul set:html={li(CITY)} />
+				<p class="sb-footer__h">Srovnání</p><ul set:html={li(CITY)} />
 				<p class="sb-footer__h">Znamení a láska</p><ul set:html={li(STARS)} />
 				<p class="sb-footer__h">Sbalit.cz</p><ul set:html={li(WEB)} />
 			</div>

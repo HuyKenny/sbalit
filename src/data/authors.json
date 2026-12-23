@@ -1,23 +1,7 @@
 {
  "admin": {
-  "name": "Jan",
-  "avatar": "/wp-content/uploads/2024/01/Leonardo_Diffusion_XL_Boy_30year_old_with_glass_black_hair_mix_3-150x150.jpg",
-  "bio": "Jan je zakladatelem blogu Sbalit.cz a jeho cílem je pomoci mužům a ženám najít, získat a udržet si svého vysněného partnera, se kterým budou šťastní ve vztahu. Pomáhat lidem, aby se lépe rozvíjeli v osobním životě a zlepšili svou finanční situaci.",
-  "sameAs": [
-   "https://sbalit.cz"
-  ]
- },
- "lily": {
-  "name": "Lily",
-  "avatar": "/wp-content/uploads/2024/01/PhotoReal_slim_asian_girl_in_prague_2-e1706110208230-150x150.jpg",
-  "bio": "Lily je spoluzakladatelka blogu Sbalit.cz, kde prostřednictvím svých článků sdílí jedinečný ženský pohled na různé aspekty života. Její příspěvky nejen rozvíjejí myšlenky a zkušenosti, ale také inspirují k novým pohledům na svět. Připojte se k ní na cestě objevování života z perspektivy, která spojuje autentičnost, humor a hlubokou reflexi."
- },
- "jakub": {
-  "name": "Jakub",
-  "avatar": "/wp-content/uploads/2024/02/Jakub-e1706968891878-150x150.jpg",
-  "bio": "Jakub je IT specialista, redaktor na Sbalit.cz a vášnivý sportovec. S jeho dovednostmi v oblasti informačních technologií a jeho vášní pro psaní máme jistotu, že jeho příspěvky budou nejen odborné, ale také zajímavé a dobře napsané. Mimo pracovní sféru Jakub intenzivně provozuje sport, což mu dodává energii a inspiraci pro jeho další úspěchy na všech frontách.",
-  "sameAs": [
-   "http://Alkoholicky.cz"
-  ]
+  "name": "Redakce Sbalit.cz",
+  "avatar": "/wp-content/uploads/2026/06/sbalit-icon-270x270.png",
+  "bio": "Připravujeme recenze seznamek a články o seznamování a vztazích. U recenzí uvádíme, z čeho vycházejí, a pořadí v žebříčku neovlivňují provize."
  }
 }

@@ -5,7 +5,7 @@
   "name": "Seznamování a komunikace",
   "desc": "",
   "seo": {
-   "title": "Seznamování a komunikace: jak oslovit a o čem mluvit | Sbalit.cz",
+   "title": "Seznamování a komunikace: o čem mluvit | Sbalit.cz",
    "desc": "Jak oslovit ženu, co napsat na seznamce, o čem mluvit na rande a jak získat číslo. Praktické rady o seznamování a komunikaci bez trapných hlášek."
   }
  },
@@ -98,7 +98,10 @@
   "slug": "citaty-a-prani",
   "name": "Citáty a přání",
   "desc": "",
-  "seo": {}
+  "seo": {
+   "title": "Citáty a přání: láska, přátelství, svatba | Sbalit.cz",
+   "desc": "Citáty o lásce, přátelství a životě s ověřenými autory a vlastní texty přání ke svatbě, výročí i dalším příležitostem."
+  }
  },
  {
   "id": 2,

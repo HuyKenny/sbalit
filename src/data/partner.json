@@ -43,28 +43,6 @@
    }
   ]
  },
- "sex-pri-menstruaci": {
-  "typ": "post",
-  "vlna": 1,
-  "cile": [
-   {
-    "url": "https://eroka.cz/intimni-komfort-bez-tabu-jak-skutecne-pecovat-o-sve-zenstvi-aby-bylo-zdrave-a-spokojene/",
-    "titulek": "Intimní komfort bez tabu: péče o své ženství",
-    "popis": "Co pomáhá, aby bylo tělo zdravé a příjemné."
-   }
-  ]
- },
- "6-skvelych-mist-na-sex-kam-vzit-zenu-po-uspesnem-rande": {
-  "typ": "post",
-  "vlna": 1,
-  "cile": [
-   {
-    "url": "https://eroka.cz/sex-v-aute-tipy/",
-    "titulek": "Sex v autě: tipy, jak na to pohodlně a bez průšvihu",
-    "popis": "Když se intimní chvíle odehrávají jinde než doma."
-   }
-  ]
- },
  "vztah-bez-sexu": {
   "typ": "post",
   "vlna": 2,
@@ -122,17 +100,6 @@
     "url": "https://eroka.cz/jak-vybrat-eroticke-pradlo-podle-postavy-a-prilezitosti/",
     "titulek": "Jak vybrat erotické prádlo podle postavy a příležitosti",
     "popis": "Typy, materiály a velikosti, ve kterých se budete cítit dobře."
-   }
-  ]
- },
- "krize-ve-vztahu": {
-  "typ": "post",
-  "vlna": 2,
-  "cile": [
-   {
-    "url": "https://eroka.cz/hlad-po-doteku-ticha-epidemie-ktera-nici-nase-dusevni-zdravi-jak-ji-poznat-a-nasytit/",
-    "titulek": "Hlad po doteku: tichá epidemie, která ničí vztahy",
-    "popis": "Proč nám dotek chybí víc, než si přiznáváme."
    }
   ]
  },

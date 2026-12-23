@@ -100,7 +100,7 @@ p { margin: 0 0 1em; }
 	text-decoration: none; letter-spacing: .01em;
 }
 a.sb-chip:hover { background: var(--violet); color: #fff; }
-.sb-chip--soft { background: var(--blush); color: var(--pink-d); }
+.sb-chip--soft { background: var(--blush); color: #b80d4d; }
 .sb-kicker {
 	display: inline-flex; align-items: center; gap: .45em; margin: 0 0 1em; padding: .4em .9em;
 	background: #fff; border: 1.5px solid var(--line); border-radius: 999px;

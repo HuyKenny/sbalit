@@ -21,7 +21,7 @@ function social(title: string, desc: string | undefined, url: string, type: stri
 const LOGO = { '@type': 'ImageObject', '@id': `${SITE}/#logo`, url: `${SITE}/wp-content/uploads/2026/06/logo-sbalit-150x80.png`, contentUrl: `${SITE}/wp-content/uploads/2026/06/logo-sbalit-150x80.png`, caption: 'Sbalit', inLanguage: 'cs' };
 const ORG = { '@type': 'Organization', '@id': `${SITE}/#person`, name: 'Sbalit', logo: LOGO, image: LOGO, founder: { '@type': 'Person', '@id': 'https://huy.cz/#kenny', name: 'Ha Duy Huy', alternateName: 'Kenny', url: 'https://huy.cz/', jobTitle: 'SEO konzultant' } };
 const website = (home = false) => ({ '@type': 'WebSite', '@id': `${SITE}/#website`, url: SITE, name: 'Sbalit', publisher: { '@id': `${SITE}/#person` }, inLanguage: 'cs', ...(home ? { potentialAction: { '@type': 'SearchAction', target: `${SITE}/?s={search_term_string}`, 'query-input': 'required name=search_term_string' } } : {}) });
-const person = (slug = 'admin') => { const a = author(slug), id = `${SITE}/author/${slug}/`, img = SITE + a.avatar; return { '@type': 'Person', '@id': id, name: a.name, url: id, image: { '@type': 'ImageObject', '@id': img, url: img, caption: a.name, inLanguage: 'cs' }, ...(a.sameAs ? { sameAs: a.sameAs } : {}) }; };
+const person = (slug = 'admin') => ({ '@type': 'Organization', '@id': `${SITE}/o-nas/#redakce`, name: author(slug).name, url: `${SITE}/o-nas/`, parentOrganization: { '@id': `${SITE}/#person` } });
 
 /** Articles and pages. */
 export function entryHead(e: Post | Page, kind: 'post' | 'page'): Head {
@@ -50,14 +50,14 @@ export function listHead(a: { path: string; title: string; desc?: string; og?: s
 	const url = SITE + a.path;
 	return { title: a.title, desc: a.desc, robots: ROBOTS, canonical: url, prev: a.prev && SITE + a.prev, next: a.next && SITE + a.next,
 		meta: social(a.title, a.desc, url, a.type, a.og ? ogFile(a.og, a.title) : undefined, [], [], a.count !== undefined ? [['Příspěvky', String(a.count)]] : []),
-		ld: [{ '@context': 'https://schema.org', '@graph': [{ '@type': 'Person', '@id': `${SITE}/#person`, name: 'Sbalit', image: LOGO }, website(), { '@type': 'CollectionPage', '@id': `${url}#webpage`, url, name: a.title, isPartOf: { '@id': `${SITE}/#website` }, inLanguage: 'cs' }] }] };
+		ld: [{ '@context': 'https://schema.org', '@graph': [ORG, website(), { '@type': 'CollectionPage', '@id': `${url}#webpage`, url, name: a.title, isPartOf: { '@id': `${SITE}/#website` }, inLanguage: 'cs' }] }] };
 }
 
 export function reviewHead(r: Review): Head {
 	const url = SITE + r.path, title = r.seo.title ?? `${r.title} - Sbalit.cz`, desc = r.seo.desc ?? r.excerpt, m = r.media ? media[r.media] : undefined;
 	return { title, desc, robots: ROBOTS, canonical: url,
 		meta: social(title, desc, url, 'article', ogFile('r-' + r.slug, title) ?? (m && { url: m.url, w: m.w, h: m.h, alt: m.alt || r.title, type: m.type }), r.modified !== r.date ? [['og:updated_time', iso(r.modified)]] : [], [], []),
-		ld: [{ '@context': 'https://schema.org', '@type': 'Product', name: r.title, description: r.desc, brand: { '@type': 'Brand', name: r.title }, review: { '@type': 'Review', reviewRating: { '@type': 'Rating', ratingValue: r.rating, bestRating: '10', worstRating: '1' }, author: { '@type': 'Person', name: 'Jan' }, datePublished: r.modified.slice(0, 10) }, ...(m ? { image: SITE + m.url } : {}) }] };
+		ld: [{ '@context': 'https://schema.org', '@type': 'Product', name: r.title, description: r.desc, brand: { '@type': 'Brand', name: r.title }, review: { '@type': 'Review', reviewRating: { '@type': 'Rating', ratingValue: r.rating, bestRating: '10', worstRating: '1' }, author: { '@type': 'Organization', name: 'Redakce Sbalit.cz', url: `${SITE}/o-nas/` }, datePublished: r.modified.slice(0, 10) }, ...(m ? { image: SITE + m.url } : {}) }] };
 }
 
 /* ---------- JSON-LD printed at the end of the page ---------- */

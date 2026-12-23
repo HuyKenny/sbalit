@@ -10,7 +10,8 @@ const cat = slug ? categories.find((c) => c.slug === slug)! : undefined;
 const base = cat ? `/category/${slug}/` : '/blog/', all = cat ? inCategory(slug) : posts;
 const last = Math.ceil(all.length / 12), url = (n: number) => (n === 1 ? base : `${base}page/${n}/`), list = all.slice((no - 1) * 12, no * 12);
 const blog = wpPage('/blog/');
-const head = listHead({ path: url(no), title: cat ? (cat.seo.title ?? `${cat.name} - Sbalit.cz`) : blog.seo.title!, desc: cat ? cat.seo.desc || cat.desc || undefined : blog.seo.desc, og: cat ? undefined : 'blog', type: cat ? 'article' : 'website', count: cat?.count, prev: no > 1 ? url(no - 1) : undefined, next: no < last ? url(no + 1) : undefined });
+const paged = (t: string) => (no > 1 ? `${cat ? cat.name : 'Blog o seznamování'} – strana ${no} | Sbalit.cz` : t);
+const head = listHead({ path: url(no), title: paged(cat ? (cat.seo.title ?? `${cat.name} - Sbalit.cz`) : blog.seo.title!), desc: no > 1 ? `${cat ? cat.name : 'Blog o seznamování a vztazích'}: další články, strana ${no} z ${last}.` : cat ? cat.seo.desc || cat.desc || undefined : blog.seo.desc, og: cat ? undefined : 'blog', type: cat ? 'article' : 'website', count: cat?.count, prev: no > 1 ? url(no - 1) : undefined, next: no < last ? url(no + 1) : undefined });
 const h1 = (cat ? esc(cat.name) : 'Blog o seznamování a vztazích') + (no > 1 ? ` <span class="sb-page-no">– strana ${no}</span>` : '');
 const lead = cat ? esc(cat.desc) : 'Jak napsat první zprávu, kam na rande, jak poznat falešný profil nebo jak udržet vztah. Praktické rady bez trapných hlášek.';
 // same window as paginate_links(): first, last, current ±1
