@@ -794,5 +794,5 @@ a.sb-chip:hover { background: var(--violet); color: #fff; }
 }
 .sb-more { margin: 1.6em 0; padding: 14px 18px; background: #fff; border: 1.5px solid var(--line); border-radius: 18px; } .sb-more summary { cursor: pointer; font-weight: 700; }
 /* off-screen parts of the long homepage are laid out only when scrolled to (phone main-thread time) */
-@media (max-width: 759px) { .sb-top > li:nth-child(n+4) { content-visibility: auto; contain-intrinsic-height: auto 330px; } .sb-top > li:nth-child(n+11) { contain-intrinsic-height: auto 225px; } .sbalit-tabulka-wrap--wide { content-visibility: auto; contain-intrinsic-height: auto 1500px; } .sbalit-tabulka-wrap--wide:has(.sbalit-tabulka--cost) { contain-intrinsic-height: auto 470px; } }
+@media (max-width: 759px) { .sb-top > li:nth-child(n+4) { content-visibility: auto; contain-intrinsic-height: auto 465px; } .sb-top > li:nth-child(n+11) { contain-intrinsic-height: auto 310px; } .sbalit-tabulka-wrap--wide { content-visibility: auto; contain-intrinsic-height: auto 2403px; } .sbalit-tabulka-wrap--wide:has(.sbalit-tabulka--cost) { contain-intrinsic-height: auto 481px; } }
 .sb-card__more { display: inline-block; min-height: 28px; line-height: 28px; }
