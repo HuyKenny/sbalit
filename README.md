@@ -26,3 +26,9 @@ node scripts/test-browser.cjs        # consent, GA4, menu, search, calculator, /
 python3 scripts/check-parity.py      # against the WordPress snapshot (local backup only)
 gh workflow run build.yml -f mode=quick   # fast deploy of a small fix
 ```
+
+## Publishing texts
+
+`python3 scripts/publish.py <batch.json>` writes articles, pages and reviews into `src/data/` (`--dry` only reports,
+`--only <slug>` limits the batch, `--touch` updates the modified date). Items with `publish_at` in the future are left out
+of the build until the daily run picks them up. Then commit and push; the push deploys.
