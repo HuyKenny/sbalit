@@ -9,7 +9,7 @@ const html = all.filter((f) => f.endsWith('.html'));
 if (all.length > 19000) E('limit', `${all.length} files (Cloudflare Pages allows 20 000)`);
 // 1) URLs known from WordPress
 const known = JSON.parse(readFileSync('seed/live-urls.json', 'utf8'));
-for (const [p, v] of Object.entries(known)) {
+for (const [p, v] of Object.entries(known)) { if (v[0] === 410) v[0] = 404; // 410 comes from the Pages Function, not from dist/
 	if (p.startsWith('/go/')) { const s = p.slice(4).replace(/\/$/, ''), want = v[1]; if (v[0] === 302 && target(offers[s], 'direct') !== want) E('go', `${p} ${want} -> ${target(offers[s], 'direct')}`); continue; }
 	const r = resolve(p.split('?')[0]);
 	const same = r.status === v[0] || (v[0] === 301 && r.status === 308);

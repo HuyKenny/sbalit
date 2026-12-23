@@ -10,7 +10,10 @@ out.push('/go/* / 302', '/feed /feed/ 301', '/feed/ /feed/index.xml 200', '/comm
 if (st > 1900) throw new Error(`too many static redirects: ${st}`);
 if (out.some((l) => l.length > 1000)) throw new Error('redirect line over 1000 characters');
 writeFileSync('public/_redirects', out.join('\n') + '\n');
-writeFileSync('public/_routes.json', JSON.stringify({ version: 1, include: ['/go/*'], exclude: [] }) + '\n');
+// Removed pages answer 410 from functions/[[path]].js: Pages itself keeps serving deleted files from its cache for up to 7 days.
+const gone = J('gone.json').map((u) => u.slice(0, -1) + '*');
+if (gone.length > 95) throw new Error('over 100 _routes.json rules');
+writeFileSync('public/_routes.json', JSON.stringify({ version: 1, include: ['/go/*', ...gone], exclude: [] }) + '\n');
 writeFileSync('public/_headers', `https://sbalit.pages.dev/*
   X-Robots-Tag: noindex
 https://:deployment.sbalit.pages.dev/*

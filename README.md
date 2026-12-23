@@ -32,3 +32,7 @@ gh workflow run build.yml -f mode=quick   # fast deploy of a small fix
 `python3 scripts/publish.py <batch.json>` writes articles, pages and reviews into `src/data/` (`--dry` only reports,
 `--only <slug>` limits the batch, `--touch` updates the modified date). Items with `publish_at` in the future are left out
 of the build until the daily run picks them up. Then commit and push; the push deploys.
+
+## Removing a page
+
+Delete the JSON in `src/data`, then either add a 301 to `src/data/redirects.json` (only to a page with the same topic) or add the path to `src/data/gone.json` (answers 410), and update `seed/live-urls.json`. Do not rely on a plain 404: Pages keeps deleted files in its cache for up to 7 days.
