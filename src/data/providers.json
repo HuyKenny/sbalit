@@ -1,0 +1,1176 @@
+{
+ "seznamka-stesti": {
+  "op": "Zásobování a.s.",
+  "since": 2006,
+  "terms": "clean",
+  "verify": "id",
+  "verifyText": "BankID zdarma nebo platba z účtu",
+  "match": "search",
+  "apps": "android",
+  "cs": true,
+  "msg": "limit",
+  "msgText": "1 nový člověk denně",
+  "plans": [
+   [
+    "NAPLNO na 6 měsíců",
+    99,
+    6
+   ],
+   [
+    "NAPLNO na 12 měsíců",
+    178,
+    12
+   ]
+  ],
+  "cost3": 99,
+  "cost12": 178,
+  "price": "zdarma / 99 Kč na 6 měsíců",
+  "publicPrice": true,
+  "renew": "no",
+  "renewText": "ne, jednorázová platba",
+  "cancel": "Není co rušit, členství NAPLNO po zaplaceném období skončí.",
+  "delete": "self",
+  "termsCs": true,
+  "note": "NAPLNO dovolí oslovit 20 nových lidí denně a vypne reklamy. Zkušebních 18 dní stojí 10 Kč při ověření platbou z účtu. Vedle toho existuje VIP členství, jehož cenu web ukazuje až po přihlášení.",
+  "src": [
+   [
+    "ceník NAPLNO",
+    "https://www.stesti.cz/napoveda/?platba-naplno"
+   ],
+   [
+    "ověření profilu",
+    "https://www.stesti.cz/napoveda/?overeny-profil"
+   ],
+   [
+    "pravidla",
+    "https://www.stesti.cz/napoveda/?pravidla"
+   ],
+   [
+    "zrušení profilu",
+    "https://www.stesti.cz/napoveda/?zruseni-profilu"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "znamost": {
+  "op": "",
+  "since": 2001,
+  "terms": "clean",
+  "verify": "manual",
+  "verifyText": "kontrola profilů a fotek moderátorem",
+  "match": "search",
+  "apps": "web",
+  "cs": true,
+  "msg": "free",
+  "msgText": "neomezeně",
+  "plans": [
+   [
+    "Zlatý účet na rok",
+    750,
+    12
+   ]
+  ],
+  "cost3": 0,
+  "cost12": 0,
+  "price": "zdarma / Zlatý účet 750 Kč ročně",
+  "publicPrice": true,
+  "renew": "no",
+  "renewText": "ne, jednorázová platba",
+  "cancel": "Není co rušit, Zlatý účet se podle podmínek sám neobnovuje.",
+  "delete": "self",
+  "termsCs": true,
+  "note": "Cenu Zlatého účtu jsme naposledy viděli 4. 10. 2026. Pro psaní není potřeba, přidává hlavně web bez reklam a delší uchování zpráv.",
+  "src": [
+   [
+    "obchodní podmínky",
+    "https://znamost.cz/seznamka.php?s=771"
+   ],
+   [
+    "nápověda",
+    "https://znamost.cz/seznamka.php?s=6"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "facebook-seznamka": {
+  "op": "Meta",
+  "since": 2020,
+  "terms": "unknown",
+  "verify": "none",
+  "verifyText": "nezjištěno",
+  "match": "swipe",
+  "apps": "both",
+  "cs": true,
+  "msg": "free",
+  "msgText": "celá služba",
+  "plans": [],
+  "cost3": 0,
+  "cost12": 0,
+  "price": "zdarma",
+  "publicPrice": true,
+  "renew": "no",
+  "renewText": "ne, nic se neplatí",
+  "cancel": "Není co rušit, služba nemá předplatné.",
+  "delete": "self",
+  "termsCs": true,
+  "note": "Meta u Seznamky žádné předplatné nenabízí. Funguje jen v mobilní aplikaci Facebook.",
+  "src": [
+   [
+    "stránka služby",
+    "https://www.facebook.com/dating"
+   ],
+   [
+    "oznámení Mety o službě",
+    "https://about.fb.com/news/2019/09/facebook-dating/"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "boo": {
+  "op": "Boo Enterprises, Inc.",
+  "terms": "unknown",
+  "verify": "photo",
+  "verifyText": "selfie",
+  "match": "test",
+  "apps": "both",
+  "cs": true,
+  "msg": "match",
+  "msgText": "po vzájemné shodě",
+  "plans": [
+   [
+    "Boo Infinity na 1 měsíc",
+    149,
+    1
+   ],
+   [
+    "Boo Infinity na 3 měsíce",
+    299,
+    3
+   ],
+   [
+    "Boo Infinity na 12 měsíců",
+    969,
+    12
+   ]
+  ],
+  "cost3": 299,
+  "cost12": 969,
+  "price": "zdarma / Infinity od 149 Kč měsíčně",
+  "publicPrice": true,
+  "renew": "self",
+  "renewText": "ano",
+  "cancel": "Předplatné vypnete v nastavení předplatných v App Store nebo Google Play, nejpozději 24 hodin před koncem období.",
+  "delete": "self",
+  "termsCs": false,
+  "note": "App Store vede i dražší varianty stejných období: 569, 1 150 a 3 690 Kč. Kterou nabídku dostanete, uvidíte až v aplikaci.",
+  "src": [
+   [
+    "App Store",
+    "https://apps.apple.com/cz/app/boo/id1498407272"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "rande-cz": {
+  "op": "TANGER infosystems s.r.o.",
+  "since": 1999,
+  "terms": "clean",
+  "verify": "mail",
+  "verifyText": "profily se předem neověřují",
+  "match": "search",
+  "apps": "web",
+  "cs": true,
+  "msg": "free",
+  "msgText": "neomezený počet vzkazů",
+  "plans": [
+   [
+    "VIP přes SMS na 15 dní",
+    50,
+    0.5
+   ],
+   [
+    "VIP přes SMS na 24 dní",
+    79,
+    0.8
+   ],
+   [
+    "VIP přes SMS na 30 dní",
+    99,
+    1
+   ]
+  ],
+  "cost3": 0,
+  "cost12": 0,
+  "price": "zdarma / VIP od 50 Kč",
+  "publicPrice": true,
+  "renew": "no",
+  "renewText": "ne, jednorázová SMS",
+  "cancel": "Není co rušit, VIP po zaplacených dnech skončí.",
+  "delete": "self",
+  "termsCs": true,
+  "note": "Dvě stránky nápovědy uvádějí pro SMS za 79 a 99 Kč různý počet dní (20 nebo 24, 26 nebo 30). V tabulce je delší varianta z ceníku kreditů. Cena VIP placeného kartou je vidět až po přihlášení.",
+  "src": [
+   [
+    "kredity a VIP",
+    "https://www.rande.cz/navod/kredity.aspx"
+   ],
+   [
+    "SMS služby",
+    "https://www.rande.cz/navod/sms.aspx"
+   ],
+   [
+    "podmínky",
+    "https://www.rande.cz/podminky.aspx"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "seznamka-cz": {
+  "op": "TANGER infosystems s.r.o.",
+  "since": 1998,
+  "terms": "clean",
+  "verify": "mail",
+  "verifyText": "inzeráty se předem neověřují",
+  "match": "search",
+  "apps": "web",
+  "cs": true,
+  "msg": "free",
+  "msgText": "inzerát i odpovědi",
+  "plans": [],
+  "cost3": 0,
+  "cost12": 0,
+  "price": "zdarma / VIP po přihlášení",
+  "publicPrice": false,
+  "renew": "no",
+  "renewText": "ne, platí se jednotlivé služby",
+  "cancel": "Není co rušit, podmínky automatickou obnovu nepopisují.",
+  "delete": "self",
+  "termsCs": true,
+  "note": "Cenu VIP web bez přihlášení neukazuje.",
+  "src": [
+   [
+    "podmínky",
+    "https://www.seznamka.cz/podminky.aspx"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "badoo": {
+  "op": "Badoo Software Ltd",
+  "terms": "unknown",
+  "verify": "photo",
+  "verifyText": "fotkou",
+  "match": "swipe",
+  "apps": "both",
+  "cs": true,
+  "msg": "match",
+  "msgText": "po shodě, část zpráv i před ní",
+  "plans": [
+   [
+    "Premium na 1 den",
+    129,
+    0.03
+   ],
+   [
+    "Premium na 7 dní",
+    179,
+    0.25
+   ],
+   [
+    "Premium na 1 měsíc",
+    459,
+    1
+   ]
+  ],
+  "cost3": 1377,
+  "cost12": 5508,
+  "price": "zdarma / Premium 459 Kč měsíčně",
+  "publicPrice": true,
+  "renew": "self",
+  "renewText": "ano",
+  "cancel": "Předplatné vypnete v nastavení předplatných v App Store nebo Google Play, nejpozději 24 hodin před koncem období.",
+  "delete": "self",
+  "termsCs": true,
+  "note": "Ceny jsou položky nákupů v českém App Store. Za tři měsíce a rok počítáme opakovanou měsíční platbu, delší balíček obchod neuvádí.",
+  "src": [
+   [
+    "App Store",
+    "https://apps.apple.com/cz/app/badoo/id351331194"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "bumble": {
+  "op": "Bumble Holding Limited",
+  "terms": "clean",
+  "verify": "id",
+  "verifyText": "fotkou, volitelně dokladem",
+  "match": "swipe",
+  "apps": "both",
+  "cs": true,
+  "msg": "match",
+  "msgText": "po vzájemné shodě",
+  "plans": [
+   [
+    "Boost na 7 dní",
+    159,
+    0.25
+   ],
+   [
+    "Premium na 7 dní",
+    299,
+    0.25
+   ],
+   [
+    "Premium na 1 měsíc",
+    669,
+    1
+   ]
+  ],
+  "cost3": 2007,
+  "cost12": 8028,
+  "price": "zdarma / Premium 669 Kč měsíčně",
+  "publicPrice": true,
+  "renew": "self",
+  "renewText": "ano",
+  "cancel": "Předplatné vypnete v nastavení předplatných v App Store nebo Google Play, nejpozději 24 hodin před koncem období.",
+  "delete": "self",
+  "termsCs": false,
+  "note": "Ceny jsou položky nákupů v českém App Store. Za tři měsíce a rok počítáme opakovanou měsíční platbu, delší balíček obchod neuvádí.",
+  "src": [
+   [
+    "App Store",
+    "https://apps.apple.com/cz/app/bumble/id930441707"
+   ],
+   [
+    "podmínky",
+    "https://bumble.com/en/terms"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "elitedate": {
+  "op": "ELITE Date s.r.o.",
+  "terms": "clean",
+  "verify": "manual",
+  "verifyText": "ruční schvalování fotek a kontrola profilů",
+  "match": "test",
+  "apps": "web",
+  "cs": true,
+  "msg": "no",
+  "msgText": "jen s prémiem",
+  "plans": [
+   [
+    "Prémium na 3 měsíce",
+    1260,
+    3
+   ],
+   [
+    "Prémium na 6 měsíců",
+    1440,
+    6
+   ],
+   [
+    "Prémium na 12 měsíců",
+    1800,
+    12
+   ]
+  ],
+  "cost3": 1260,
+  "cost12": 1800,
+  "price": "od 150 Kč/měsíc (na rok)",
+  "publicPrice": true,
+  "renew": "no",
+  "renewText": "ne, jen u varianty Continuum",
+  "cancel": "Standardní prémium po zaplacené době skončí. Variantu Continuum zrušíte kdykoli formulářem na stránce členství.",
+  "delete": "self",
+  "termsCs": true,
+  "note": "Platí se celá částka najednou. Šestiměsíční cena je v ceníku označená jako akční nabídka.",
+  "src": [
+   [
+    "ceník členství",
+    "https://www.elitedate.cz/kolik-stoji-premiove-clenstvi-a-jak-si-ho-mohu-aktivovat"
+   ],
+   [
+    "co umí základní členství",
+    "https://www.elitedate.cz/jake-funkce-nabizi-zakladni-clenstvi"
+   ],
+   [
+    "zrušení členství",
+    "https://www.elitedate.cz/jak-mohu-zrusit-sve-clenstvi-na-premiove-seznamce"
+   ],
+   [
+    "podmínky",
+    "https://www.elitedate.cz/podminky"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "tinder": {
+  "op": "Tinder LLC",
+  "terms": "clean",
+  "verify": "photo",
+  "verifyText": "selfie",
+  "match": "swipe",
+  "apps": "both",
+  "cs": true,
+  "msg": "match",
+  "msgText": "po vzájemné shodě",
+  "plans": [
+   [
+    "Gold, nejlevnější položka",
+    340,
+    0
+   ],
+   [
+    "Gold, nejdražší položka",
+    709,
+    0
+   ],
+   [
+    "Platinum",
+    859,
+    0
+   ]
+  ],
+  "cost3": null,
+  "cost12": null,
+  "price": "zdarma / Gold od 340 Kč",
+  "publicPrice": true,
+  "renew": "self",
+  "renewText": "ano",
+  "cancel": "Předplatné vypnete v nastavení předplatných v App Store nebo Google Play, nejpozději 24 hodin před koncem období.",
+  "delete": "self",
+  "termsCs": false,
+  "note": "Český App Store u položek neuvádí délku předplatného, proto z nich nepočítáme cenu za tři měsíce ani za rok. Cena se liší i podle účtu.",
+  "src": [
+   [
+    "App Store",
+    "https://apps.apple.com/cz/app/tinder/id547702041"
+   ],
+   [
+    "podmínky",
+    "https://policies.tinder.com/terms/intl/en"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "mileneckaseznamka": {
+  "op": "Martin Moravec, IČ 76408256",
+  "terms": "clean",
+  "verify": "manual",
+  "verifyText": "průběžná kontrola nových profilů",
+  "match": "search",
+  "apps": "web",
+  "cs": true,
+  "msg": "free",
+  "msgText": "neomezeně",
+  "plans": [],
+  "cost3": 0,
+  "cost12": 0,
+  "price": "zdarma / VIP jednorázově",
+  "publicPrice": false,
+  "renew": "no",
+  "renewText": "ne, VIP se platí jednou navždy",
+  "cancel": "Není co rušit, VIP je jednorázová platba bez obnovy.",
+  "delete": "unknown",
+  "termsCs": true,
+  "note": "VIP je podle provozovatele doživotní. Jeho cenu web bez přihlášení neukazuje.",
+  "src": [
+   [
+    "stránka VIP",
+    "https://www.mileneckaseznamka.cz/p-vip"
+   ],
+   [
+    "podmínky",
+    "https://www.mileneckaseznamka.cz/page-obchodni-podminky"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "yellobar": {
+  "op": "Yellobar s.r.o.",
+  "terms": "clean",
+  "verify": "photo",
+  "verifyText": "fotkou na vyžádání",
+  "match": "search",
+  "apps": "web",
+  "cs": true,
+  "msg": "no",
+  "msgText": "rozsah základní verze web nepopisuje",
+  "plans": [
+   [
+    "Plná verze, jednorázově",
+    299,
+    0
+   ]
+  ],
+  "cost3": 299,
+  "cost12": 299,
+  "price": "299 Kč jednorázově",
+  "publicPrice": true,
+  "renew": "no",
+  "renewText": "ne, jednorázová platba",
+  "cancel": "Není co rušit, poplatek se platí jednou. Zpět ho ale nedostanete.",
+  "delete": "self",
+  "termsCs": true,
+  "note": "Základní verze je podle podmínek zdarma, plnou odemkne jednorázový poplatek. Volitelný inzerát stojí 29 Kč na 3 dny.",
+  "src": [
+   [
+    "podmínky",
+    "https://yellobar.com/page/podminky/"
+   ],
+   [
+    "nápověda",
+    "https://yellobar.com/page/napoveda/"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "grindr": {
+  "op": "Grindr LLC",
+  "terms": "clean",
+  "verify": "none",
+  "verifyText": "nezjištěno",
+  "match": "search",
+  "apps": "both",
+  "cs": true,
+  "msg": "free",
+  "msgText": "i bez vzájemné shody",
+  "plans": [
+   [
+    "XTRA, nejlevnější položka",
+    299,
+    0
+   ],
+   [
+    "Unlimited, nejlevnější položka",
+    630,
+    0
+   ],
+   [
+    "Unlimited na den",
+    249,
+    0.03
+   ]
+  ],
+  "cost3": 0,
+  "cost12": 0,
+  "price": "zdarma / XTRA od 299 Kč",
+  "publicPrice": true,
+  "renew": "self",
+  "renewText": "ano",
+  "cancel": "Předplatné vypnete v nastavení předplatných v App Store nebo Google Play, nejpozději 24 hodin před koncem období.",
+  "delete": "self",
+  "termsCs": false,
+  "note": "Český App Store u většiny položek neuvádí délku předplatného. Pro psaní placená verze potřeba není.",
+  "src": [
+   [
+    "App Store",
+    "https://apps.apple.com/cz/app/grindr/id319881193"
+   ],
+   [
+    "podmínky",
+    "https://www.grindr.com/terms-of-service"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "jiskreni": {
+  "op": "Jiskření.cz, s.r.o.",
+  "since": 2010,
+  "terms": "clean",
+  "verify": "mail",
+  "verifyText": "e-mail, telefon jen u rizikových účtů",
+  "match": "search",
+  "apps": "web",
+  "cs": true,
+  "msg": "limit",
+  "msgText": "5 nových konverzací denně",
+  "plans": [
+   [
+    "VIP na 1 měsíc",
+    149,
+    1
+   ],
+   [
+    "VIP na 3 měsíce",
+    419,
+    3
+   ],
+   [
+    "VIP na 12 měsíců",
+    1499,
+    12
+   ]
+  ],
+  "cost3": 419,
+  "cost12": 1499,
+  "price": "zdarma / VIP od 125 Kč měsíčně",
+  "publicPrice": true,
+  "renew": "self",
+  "renewText": "ano",
+  "cancel": "Předplatné vypnete kdykoli v sekci Můj účet → Nastavení. Zaplacené období doběhne.",
+  "delete": "self",
+  "termsCs": true,
+  "note": "Prvních 7 dní je zdarma, kartu ale zadáváte hned a potom se strhne celý zvolený tarif. Dva dny předem má přijít e-mail s připomínkou.",
+  "src": [
+   [
+    "ceník členství",
+    "https://www.jiskreni.cz/clenstvi"
+   ],
+   [
+    "podmínky",
+    "https://www.jiskreni.cz/obchodni-podminky"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "hinge": {
+  "op": "Hinge, Inc.",
+  "terms": "clean",
+  "verify": "photo",
+  "verifyText": "selfie",
+  "match": "swipe",
+  "apps": "both",
+  "cs": false,
+  "msg": "match",
+  "msgText": "po vzájemné shodě",
+  "plans": [
+   [
+    "Hinge+, nejlevnější položka",
+    140,
+    0
+   ],
+   [
+    "HingeX, nejlevnější položka",
+    210,
+    0
+   ]
+  ],
+  "cost3": null,
+  "cost12": null,
+  "price": "zdarma / Hinge+ od 140 Kč",
+  "publicPrice": true,
+  "renew": "self",
+  "renewText": "ano",
+  "cancel": "Předplatné vypnete v nastavení předplatných v App Store nebo Google Play, nejpozději 24 hodin před koncem období.",
+  "delete": "self",
+  "termsCs": false,
+  "note": "Český App Store u položek neuvádí délku předplatného, nejnižší částka nemusí být cena za měsíc.",
+  "src": [
+   [
+    "App Store",
+    "https://apps.apple.com/cz/app/hinge/id595287172"
+   ],
+   [
+    "podmínky",
+    "https://hinge.co/terms"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "feeld": {
+  "op": "Feeld Ltd",
+  "terms": "unknown",
+  "verify": "photo",
+  "verifyText": "ověření identity obličejem",
+  "match": "swipe",
+  "apps": "both",
+  "cs": false,
+  "msg": "match",
+  "msgText": "po vzájemné shodě",
+  "plans": [
+   [
+    "Majestic na 30 dní",
+    439,
+    1
+   ],
+   [
+    "Majestic na 90 dní",
+    879,
+    3
+   ],
+   [
+    "Majestic na 1 rok",
+    2190,
+    12
+   ]
+  ],
+  "cost3": 879,
+  "cost12": 2190,
+  "price": "zdarma / Majestic od 439 Kč",
+  "publicPrice": true,
+  "renew": "self",
+  "renewText": "ano",
+  "cancel": "Předplatné vypnete v nastavení předplatných v App Store nebo Google Play, nejpozději 24 hodin před koncem období.",
+  "delete": "self",
+  "termsCs": false,
+  "note": "Ceny jsou položky nákupů v českém App Store.",
+  "src": [
+   [
+    "App Store",
+    "https://apps.apple.com/cz/app/feeld-open-curious-dating/id887914690"
+   ],
+   [
+    "Google Play",
+    "https://play.google.com/store/apps/details?id=co.feeld&hl=cs&gl=CZ"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "amateri": {
+  "op": "Deka International LLC",
+  "since": 2003,
+  "terms": "clean",
+  "verify": "id",
+  "verifyText": "telefon povinně, BankID nebo doklad dobrovolně",
+  "match": "search",
+  "apps": "web",
+  "cs": true,
+  "msg": "unknown",
+  "msgText": "rozsah bez VIP web nepopisuje",
+  "plans": [],
+  "cost3": null,
+  "cost12": null,
+  "price": "zdarma / VIP po přihlášení",
+  "publicPrice": false,
+  "renew": "self",
+  "renewText": "jen u opakované platby",
+  "cancel": "VIP zrušíte kdykoli ve svém účtu. Peníze se vracejí jen v kreditech.",
+  "delete": "self",
+  "termsCs": true,
+  "note": "Cenu VIP web bez přihlášení neukazuje. Koupit se dá jednorázově, nebo opakovanou platbou.",
+  "src": [
+   [
+    "podmínky VIP členství",
+    "https://www.amateri.com/cs/legal/terms-vip-membership"
+   ],
+   [
+    "pravidla ověřování",
+    "https://www.amateri.com/cs/legal/profile-verification-rules"
+   ],
+   [
+    "obchodní podmínky",
+    "https://www.amateri.com/cs/legal/general-terms-conditions"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "okcupid": {
+  "op": "Match Group Americas, LLC",
+  "terms": "unknown",
+  "verify": "none",
+  "verifyText": "nezjištěno",
+  "match": "test",
+  "apps": "both",
+  "cs": false,
+  "msg": "match",
+  "msgText": "po vzájemné shodě",
+  "plans": [
+   [
+    "Premium, nejlevnější položka",
+    189,
+    0
+   ],
+   [
+    "Premium, nejdražší položka",
+    1150,
+    0
+   ]
+  ],
+  "cost3": null,
+  "cost12": null,
+  "price": "zdarma / Premium od 189 Kč",
+  "publicPrice": true,
+  "renew": "self",
+  "renewText": "ano",
+  "cancel": "Předplatné vypnete v nastavení předplatných v App Store nebo Google Play, nejpozději 24 hodin před koncem období.",
+  "delete": "self",
+  "termsCs": false,
+  "note": "Český App Store u položek neuvádí délku předplatného.",
+  "src": [
+   [
+    "App Store",
+    "https://apps.apple.com/cz/app/okcupid/id338701294"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "raya": {
+  "op": "Raya App Inc",
+  "terms": "clean",
+  "verify": "manual",
+  "verifyText": "přihlášku schvaluje komise",
+  "match": "swipe",
+  "apps": "ios",
+  "cs": false,
+  "msg": "no",
+  "msgText": "jen členové",
+  "plans": [
+   [
+    "Membership, nejlevnější položka",
+    699,
+    0
+   ],
+   [
+    "Raya+ Membership",
+    1090,
+    0
+   ]
+  ],
+  "cost3": null,
+  "cost12": null,
+  "price": "členství od 699 Kč",
+  "publicPrice": true,
+  "renew": "self",
+  "renewText": "ano",
+  "cancel": "Členství vypnete v nastavení předplatných ve svém Apple ID.",
+  "delete": "self",
+  "termsCs": false,
+  "note": "Český App Store u položek neuvádí délku členství.",
+  "src": [
+   [
+    "App Store",
+    "https://apps.apple.com/cz/app/raya/id957215308"
+   ],
+   [
+    "podmínky",
+    "https://www.rayatheapp.com/terms"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "be2": {
+  "op": "be2 S.à r.l.",
+  "terms": "unknown",
+  "verify": "none",
+  "verifyText": "nezjištěno",
+  "match": "test",
+  "apps": "both",
+  "cs": true,
+  "msg": "no",
+  "msgText": "jen s prémiem",
+  "plans": [
+   [
+    "Premium na 1 měsíc",
+    1150,
+    1
+   ],
+   [
+    "Premium na 3 měsíce",
+    2250,
+    3
+   ],
+   [
+    "Premium na 6 měsíců",
+    3290,
+    6
+   ]
+  ],
+  "cost3": 2250,
+  "cost12": 6580,
+  "price": "od 548 Kč/měsíc (na 6 měsíců)",
+  "publicPrice": true,
+  "renew": "self",
+  "renewText": "ano",
+  "cancel": "Obnovu vypnete v nastavení předplatných svého účtu v obchodě s aplikacemi, nejpozději 24 hodin před koncem období.",
+  "delete": "self",
+  "termsCs": false,
+  "note": "Ceny jsou z českého App Store. Ceník a podmínky na webu be2 se nám automaticky načíst nepodařilo, na webu proto můžete dostat jinou nabídku. Rok počítáme jako dvakrát šest měsíců.",
+  "src": [
+   [
+    "App Store",
+    "https://apps.apple.com/cz/app/be2-matchmaking-for-singles/id1053011590"
+   ],
+   [
+    "Google Play",
+    "https://play.google.com/store/apps/details?id=com.be2.android&hl=cs"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "flirtkontakt": {
+  "op": "Internet portal s.r.o.",
+  "terms": "virtual",
+  "verify": "photo",
+  "verifyText": "více metod podle provozovatele",
+  "match": "search",
+  "apps": "web",
+  "cs": true,
+  "msg": "part",
+  "msgText": "ženy zdarma, muži s předplatným",
+  "clause": "Některé účty „byly a mohou být uměle vytvořeny provozovatelem“, nejsou označené a moderátoři z nich posílají zprávy.",
+  "plans": [
+   [
+    "Zkušební týden (kartou)",
+    99,
+    0.25
+   ],
+   [
+    "1 měsíc (kartou)",
+    349,
+    1
+   ],
+   [
+    "3 měsíce (kartou)",
+    899,
+    3
+   ],
+   [
+    "6 měsíců (kartou)",
+    1499,
+    6
+   ],
+   [
+    "12 měsíců (kartou)",
+    2699,
+    12
+   ]
+  ],
+  "cost3": 899,
+  "cost12": 2699,
+  "price": "od 225 Kč/měsíc (na rok)",
+  "publicPrice": true,
+  "renew": "written",
+  "renewText": "ano, u plateb kartou",
+  "cancel": "Předplatné vypovíte e-mailem na podporu, zkušební týden nejpozději 3 dny před koncem.",
+  "delete": "written",
+  "termsCs": true,
+  "note": "Ženy mají plné členství zdarma. Převodem nebo přes SMS se platí víc. Zkušební týden se sám změní v měsíční předplatné.",
+  "src": [
+   [
+    "podmínky s ceníkem",
+    "https://flirtkontakt.cz/p/obchodni-podminky/"
+   ],
+   [
+    "úvodní stránka",
+    "https://flirtkontakt.cz/"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "victoria-milan": {
+  "op": "Star Media Labs AS",
+  "terms": "virtual",
+  "verify": "none",
+  "verifyText": "nezjištěno",
+  "match": "search",
+  "apps": "ios",
+  "cs": true,
+  "msg": "unknown",
+  "msgText": "rozsah bez prémia web nepopisuje",
+  "clause": "Provozovatel vytváří takzvané Generated Profiles, které členům píšou „for entertainment purposes“, tedy pro zábavu.",
+  "plans": [
+   [
+    "Premium v App Store, nejlevnější položka",
+    1190,
+    0
+   ],
+   [
+    "Premium v App Store, nejdražší položka",
+    2390,
+    0
+   ]
+  ],
+  "cost3": null,
+  "cost12": null,
+  "price": "Premium od 1 190 Kč",
+  "publicPrice": true,
+  "renew": "self",
+  "renewText": "ano",
+  "cancel": "Členství vypovíte online v nastavení profilu, a to 14 dní před koncem u tarifů na 1 a 3 měsíce a 28 dní u tarifů na 6 a 12 měsíců.",
+  "delete": "unknown",
+  "termsCs": false,
+  "note": "App Store u položek neuvádí délku předplatného. Ceník na webu je vidět až po registraci.",
+  "src": [
+   [
+    "podmínky (anglicky)",
+    "https://www.victoriamilan.com/static/terms-and-conditions"
+   ],
+   [
+    "App Store",
+    "https://apps.apple.com/cz/app/victoria-milan-casual-dating/id1116934101"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "elitemeetsbeauty": {
+  "op": "Nextlove Limited",
+  "terms": "clean",
+  "verify": "none",
+  "verifyText": "podle podmínek se údaje neověřují",
+  "match": "search",
+  "apps": "android",
+  "cs": true,
+  "msg": "unknown",
+  "msgText": "rozsah bez prémia web nepopisuje",
+  "plans": [],
+  "cost3": null,
+  "cost12": null,
+  "price": "zdarma / Premium po registraci",
+  "publicPrice": false,
+  "renew": "self",
+  "renewText": "ano",
+  "cancel": "Obnovu vypnete na stránce Moje členství nebo přes podporu, nejméně 7 dní předem.",
+  "delete": "unknown",
+  "termsCs": false,
+  "note": "Ceny Premium web ukazuje až po registraci. Podle podmínek může provozovatel zakládat zkušební profily k testování funkcí, o psaní členům se v nich ale nemluví.",
+  "src": [
+   [
+    "podmínky (anglicky)",
+    "https://www.elitemeetsbeauty.com/static/terms-and-conditions"
+   ],
+   [
+    "česká úvodní stránka",
+    "https://www.elitemeetsbeauty.com/cs/"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "divoke-rande": {
+  "op": "IntermaxGroup AG",
+  "terms": "virtual",
+  "verify": "none",
+  "verifyText": "nezjištěno",
+  "match": "search",
+  "apps": "web",
+  "cs": true,
+  "msg": "part",
+  "msgText": "prvních 14 dní, nejvýš 140 lidí",
+  "clause": "Provozovatel si vyhrazuje právo používat virtuální profily a posílat zprávy prostřednictvím moderátorů.",
+  "plans": [],
+  "cost3": null,
+  "cost12": null,
+  "price": "zdarma / VIP po přihlášení",
+  "publicPrice": false,
+  "renew": "written",
+  "renewText": "ano",
+  "cancel": "Výpověď posíláte písemně nejméně týden před koncem období.",
+  "delete": "written",
+  "termsCs": true,
+  "note": "Ceny VIP web ukazuje až po přihlášení.",
+  "src": [
+   [
+    "podmínky",
+    "https://www.divokerande.cz/terms"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "zrala-laska": {
+  "op": "CB Media Limited",
+  "terms": "virtual",
+  "verify": "none",
+  "verifyText": "nezjištěno",
+  "match": "search",
+  "apps": "web",
+  "cs": true,
+  "msg": "part",
+  "msgText": "prvních 14 dní, nejvýš 140 lidí",
+  "clause": "Provozovatel si vyhrazuje právo používat virtuální profily a posílat zprávy prostřednictvím moderátorů.",
+  "plans": [],
+  "cost3": null,
+  "cost12": null,
+  "price": "VIP podle ceníku po registraci",
+  "publicPrice": false,
+  "renew": "written",
+  "renewText": "ano",
+  "cancel": "Výpověď posíláte písemně nejméně týden před koncem období.",
+  "delete": "written",
+  "termsCs": true,
+  "note": "Ceny VIP web ukazuje až po registraci.",
+  "src": [
+   [
+    "podmínky",
+    "https://www.zralalaska.cz/terms"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "academic-singles": {
+  "terms": "unknown",
+  "verify": "none",
+  "verifyText": "nezjištěno",
+  "match": "test",
+  "cs": true,
+  "msg": "unknown",
+  "msgText": "nepodařilo se ověřit",
+  "plans": [],
+  "cost3": null,
+  "cost12": null,
+  "price": "cena po registraci",
+  "publicPrice": false,
+  "renew": "unknown",
+  "renewText": "nepodařilo se ověřit",
+  "cancel": "Postup jsme nemohli ověřit, před platbou si ho najděte v podmínkách.",
+  "delete": "unknown",
+  "termsCs": false,
+  "unrated": true,
+  "op": "be2 S.à r.l. (vydavatel aplikace)",
+  "apps": "android",
+  "note": "Web provozovatele se nám automaticky načíst nepodařilo, a proto jeho ceny ani podmínky neuvádíme a známku nedáváme.",
+  "src": [
+   [
+    "Google Play",
+    "https://play.google.com/store/apps/details?id=com.academicsingles.android&hl=cs"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "edarling": {
+  "terms": "unknown",
+  "verify": "none",
+  "verifyText": "nezjištěno",
+  "match": "test",
+  "cs": true,
+  "msg": "unknown",
+  "msgText": "nepodařilo se ověřit",
+  "plans": [],
+  "cost3": null,
+  "cost12": null,
+  "price": "cena po registraci",
+  "publicPrice": false,
+  "renew": "unknown",
+  "renewText": "nepodařilo se ověřit",
+  "cancel": "Postup jsme nemohli ověřit, před platbou si ho najděte v podmínkách.",
+  "delete": "unknown",
+  "termsCs": false,
+  "unrated": true,
+  "op": "be2 S.à r.l. (vydavatel aplikace)",
+  "apps": "android",
+  "note": "Web provozovatele se nám automaticky načíst nepodařilo, a proto jeho ceny ani podmínky neuvádíme a známku nedáváme.",
+  "src": [
+   [
+    "Google Play",
+    "https://play.google.com/store/apps/details?id=com.edarling.android&hl=cs"
+   ]
+  ],
+  "checked": "2026-12-23"
+ },
+ "singles50": {
+  "terms": "unknown",
+  "verify": "none",
+  "verifyText": "nezjištěno",
+  "match": "test",
+  "cs": true,
+  "msg": "unknown",
+  "msgText": "nepodařilo se ověřit",
+  "plans": [],
+  "cost3": null,
+  "cost12": null,
+  "price": "cena po registraci",
+  "publicPrice": false,
+  "renew": "unknown",
+  "renewText": "nepodařilo se ověřit",
+  "cancel": "Postup jsme nemohli ověřit, před platbou si ho najděte v podmínkách.",
+  "delete": "unknown",
+  "termsCs": false,
+  "unrated": true,
+  "op": "",
+  "apps": "web",
+  "note": "Web provozovatele se nám automaticky načíst nepodařilo, a proto jeho ceny ani podmínky neuvádíme a známku nedáváme.",
+  "src": [],
+  "checked": "2026-12-23"
+ }
+}

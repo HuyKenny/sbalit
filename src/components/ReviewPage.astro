@@ -2,17 +2,19 @@
 import Base from '../layouts/Base.astro';
 import { authorBox, content, crumbs, cta, datum, esc, icon, logoUrl, num, partnerBox, ring, toc, top, type Ctx } from '../lib/render';
 import { faqLd, reviewHead } from '../lib/head';
+import { providers } from '../lib/facts';
 import { YEAR, toplist, zamereni, type Review } from '../lib/data';
 
 const { r } = Astro.props as { r: Review };
 const place = 'r-' + r.slug, html = content(r.html, { src: place }), index = toc(html), l = logoUrl(r), n = esc(r.title);
 const alt = top(toplist(r.cats, 3, r.id), { src: place + '-alt', compact: true }), partner = partnerBox(r.slug);
-const BARS = ['Důvěryhodnost a bezpečnost', 'Profily a funkce', 'Cena a předplatné', 'Zákaznická podpora'];
+const BARS = ['Důvěryhodnost a bezpečnost', 'Profily a funkce', 'Cena a předplatné', providers[r.slug] ? 'Férovost podmínek' : 'Zákaznická podpora'];
+const score = r.rating ? `${icon('star')}${num(r.rating)}/10` : 'bez známky', p = providers[r.slug];
 ---
 <Base head={reviewHead(r)} path={r.path} tail={faqLd(html)}>
 <section class="sb-rhero">
 	<div class="sb-wrap">
-		<Fragment set:html={crumbs([['Seznamky', '/seznamky/'], [r.title, '']])} />
+		<Fragment set:html={crumbs([[r.title, '']], 'Recenze seznamek')} />
 		<div class="sb-rhero__grid">
 			<div class="sb-rhero__id">
 				<div class="sb-rhero__logo" set:html={l ? `<img src="${l}" alt="${n} logo" width="160" height="160" data-no-lazy="1" class="skip-lazy">` : ''} />
@@ -48,11 +50,11 @@ const BARS = ['Důvěryhodnost a bezpečnost', 'Profily a funkce', 'Cena a před
 		<div class="sb-sidecard">
 			<div class="sb-sidecard__head">
 				{l && <img src={l} alt="" width="56" height="56" loading="lazy">}
-				<p><b>{r.title}</b><span set:html={`${icon('star')}${num(r.rating)}/10`} /></p>
+				<p><b>{r.title}</b><span set:html={score} /></p>
 			</div>
 			{r.price && <p class="sb-sidecard__price">{r.price}</p>}
 			<Fragment set:html={cta(r, place + '-side')} />
-			<p class="sb-sidecard__note"><Fragment set:html={icon('shield')} />Registrace zdarma, bez závazku</p>
+			<p class="sb-sidecard__note"><Fragment set:html={icon('shield')} />{p ? `Předplatné se samo ${p.renew === 'no' ? 'neobnovuje' : p.renew === 'unknown' ? 'může obnovovat' : 'obnovuje'}` : 'Podmínky si přečtěte předem'}</p>
 		</div>
 		<Fragment set:html={index} />
 	</aside>
@@ -64,7 +66,7 @@ const BARS = ['Důvěryhodnost a bezpečnost', 'Profily a funkce', 'Cena a před
 </section>}
 <div class="sb-sticky" data-sb-sticky hidden>
 	{l && <img src={l} alt="" width="40" height="40" loading="lazy">}
-	<p><b>{r.title}</b><span set:html={`${icon('star')}${num(r.rating)}/10 · ${esc(r.price)}`} /></p>
+	<p><b>{r.title}</b><span set:html={`${score} · ${esc(r.price)}`} /></p>
 	<Fragment set:html={cta(r, place + '-sticky', 'Vyzkoušet', 'sb-btn sb-btn--sm')} />
 </div>
 </Base>

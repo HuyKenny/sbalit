@@ -36,3 +36,15 @@ of the build until the daily run picks them up. Then commit and push; the push d
 ## Removing a page
 
 Delete the JSON in `src/data`, then either add a 301 to `src/data/redirects.json` (only to a page with the same topic) or add the path to `src/data/gone.json` (answers 410), and update `seed/live-urls.json`. Do not rely on a plain 404: Pages keeps deleted files in its cache for up to 7 days.
+
+## Data o seznamkách (`src/data/providers.json`)
+
+Ceny, podmínky a známky seznamek mají jediný zdroj: `providers.json` (URL zdroje + datum kontroly u každé služby).
+Známky počítá `src/lib/facts.ts` podle bodů zveřejněných na `/jak-testujeme-seznamky/`; provize do výpočtu nevstupuje.
+V textech se čísla nepíšou ručně, ale kódy z `src/lib/shortcodes.ts`:
+`[znamka slug]`, `[cena slug]`, `[dilci slug]`, `[verdikt slug|pro koho]`, `[cenik slug]`, `[srovnani a,b,c]`, `[zdroje slug]`,
+`[tabulka-vse]`, `[naklady]`, `[virtualni]`, `[obnova]`, `[zdroje_vse]`. Neznámý slug shodí build, nesoulad hlídá `check-dist.mjs`.
+Kontrola cen jednou za čtvrt roku: oprav `providers.json`, `checked` a věty s částkou v recenzi. Neveřejný údaj nech prázdný, neodhaduj.
+
+`/seznamky/` je od 23. 12. 2026 sloučená do úvodní stránky (301), žebříček je na `/#zebricek`.
+Náhledové obrázky: `python3 scripts/og-images.py` (bez známek a cen, aby nezastaraly).

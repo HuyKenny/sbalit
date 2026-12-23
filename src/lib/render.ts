@@ -5,6 +5,8 @@ import partner from '../data/partner.json';
 import signs from '../data/znameni.json';
 import calcScript from './kalkulacka.js?raw';
 import { SITE, YEAR, author, categories, category, media, posts, toplist, zamSlug, zamereni, type Author, type Post, type Review } from './data';
+import { facts } from './shortcodes';
+import { providers } from './facts';
 
 export const ASSETS = '/wp-content/plugins/sbalit-customizace/assets/';
 export const esc = (s: unknown) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#039;');
@@ -73,7 +75,7 @@ export const FOCUS: [string, string, string][] = [
 	['Seznamovací aplikace', '/seznamovaci-aplikace/', 'aplikace'],
 ];
 export const logo = () => `<a class="sb-logo" href="/" aria-label="Sbalit.cz – úvodní stránka"><span class="sb-logo__mark">${icon('heart')}</span><span class="sb-logo__word">Sbalit<span>.cz</span></span></a>`;
-export const ring = (rating: string, size = 'md') => `<div class="sb-ring sb-ring--${size}" style="--p:${Math.round(+rating * 100) / 10}" role="img" aria-label="Hodnocení ${num(rating)} z 10"><b>${num(rating)}</b><small>/10</small></div>`;
+export const ring = (rating: string, size = 'md') => !rating ? `<div class="sb-ring sb-ring--${size} sb-ring--none" style="--p:0" role="img" aria-label="Bez známky"><b>–</b><small>bez známky</small></div>` : `<div class="sb-ring sb-ring--${size}" style="--p:${Math.round(+rating * 100) / 10}" role="img" aria-label="Hodnocení ${num(rating)} z 10"><b>${num(rating)}</b><small>/10</small></div>`;
 export const cta = (r: Review, place: string, label = '', cls = 'sb-btn') => `<a class="${cls}" href="${esc(r.goHref)}?src=${place}" target="_blank" rel="sponsored nofollow noopener">${esc(label || r.button)}${icon('arrow')}</a>`;
 export const focusFilter = (current = '', cls = 'sb-filter') => `<ul class="${cls}">${FOCUS.map((f) => `<li><a href="${f[1]}"${f[1] === current ? ' aria-current="page"' : ''}>${sticker(f[2], '', 'sb-filter__st')}${esc(f[0])}</a></li>`).join('')}</ul>`;
 
@@ -86,7 +88,7 @@ export function top(rs: Review[], o: { src: string; compact?: boolean }, ctx?: C
 		return `<li class="sb-card${win ? ' is-winner' : ''}">${win ? `<span class="sb-card__ribbon">${sticker('vitez', '', 'sb-card__trophy')}Vítěz ${YEAR}</span>` : ''}<span class="sb-card__rank" aria-hidden="true">${rank}</span>`
 			+ `<a class="sb-card__logo" href="${r.path}" tabindex="-1">${l ? `<img src="${l}" alt="${n} logo" width="160" height="160" loading="lazy" decoding="async">` : `<span>${esc([...r.title][0])}</span>`}</a>`
 			+ `<div class="sb-card__main"><p class="sb-card__name"><a href="${r.path}">${n}</a></p>`
-			+ (r.cats.length ? `<p class="sb-chips">${r.cats.slice(0, 2).map((c) => `<span class="sb-chip">${esc(zamereni.find((z) => z.slug === c)!.name)}</span>`).join('')}</p>` : '')
+			+ (r.cats.length ? `<p class="sb-chips">${r.cats.slice(0, 2).map((c) => `<span class="sb-chip">${esc(zamereni.find((z) => z.slug === c)!.name)}</span>`).join('')}${providers[r.slug]?.terms === 'virtual' ? '<span class="sb-chip sb-chip--warn">Podmínky dovolují virtuální profily</span>' : ''}</p>` : '')
 			+ `<p class="sb-card__desc">${esc(trimWords(r.desc, 22))}</p>`
 			+ (r.pros.length && !o.compact ? `<ul class="sb-card__pros">${r.pros.slice(0, 3).map((p) => `<li>${icon('check')}${esc(p)}</li>`).join('')}</ul>` : '')
 			+ `</div><div class="sb-card__side">${ring(r.rating, 'sm')}${r.price ? `<p class="sb-card__price">${esc(r.price)}</p>` : ''}${r.facts.length ? `<p class="sb-card__facts">${esc(r.facts[0])}</p>` : ''}`
@@ -105,7 +107,7 @@ export const avatar = (a: Author, size: number, alt: string, cls: string) => `<i
 export const authorBox = (a: Author = author()) => `<aside class="sb-author">${avatar(a, 72, a.name, 'sb-author__img')}<div><p class="sb-author__name">${a.name}</p><p class="sb-author__bio">${a.bio}</p><p class="sb-author__links"><a href="/jak-testujeme-seznamky/">Jak hodnotíme seznamky</a> · <a href="/o-nas/">O nás</a></p></div></aside>`;
 export function ctaBand(src: string) {
 	const r = toplist([], 1)[0]; if (!r) return '';
-	return `<section class="sb-band"><div class="sb-wrap sb-band__in">${sticker('testujeme', '', 'sb-band__st')}<div><p class="sb-band__kicker">Nevíte, kde začít?</p><p class="sb-band__title">Naše jednička pro rok ${YEAR}: <span>${esc(r.title)}</span></p><p class="sb-band__text">${esc(trimWords(r.desc, 18))}</p></div><div class="sb-band__cta">${cta(r, src + '-band', '', 'sb-btn sb-btn--light')}<a class="sb-band__all" href="/seznamky/">Celý žebříček</a></div></div></section>`;
+	return `<section class="sb-band"><div class="sb-wrap sb-band__in">${sticker('testujeme', '', 'sb-band__st')}<div><p class="sb-band__kicker">Nevíte, kde začít?</p><p class="sb-band__title">Naše jednička pro rok ${YEAR}: <span>${esc(r.title)}</span></p><p class="sb-band__text">${esc(trimWords(r.desc, 18))}</p></div><div class="sb-band__cta">${cta(r, src + '-band', '', 'sb-btn sb-btn--light')}<a class="sb-band__all" href="/#zebricek">Celý žebříček</a></div></div></section>`;
 }
 /** Links to the sister magazine eroka.cz; higher waves stay off. */
 const PARTNER_WAVE = 1, PARTNER_REL = 'nofollow noopener';
@@ -119,23 +121,23 @@ export function toc(html: string, min = 3) {
 	return `<nav class="sb-toc" aria-label="Obsah"><p class="sb-toc__title">Obsah</p><ol>${m.map((h) => `<li><a href="#${h[1]}">${strip(h[2])}</a></li>`).join('')}</ol></nav>`;
 }
 export type Crumb = [string, string];
-export function crumbs(c: Crumb[]) {
-	const all: Crumb[] = [['Sbalit.cz', '/'], ...c];
+export function crumbs(c: Crumb[], root = 'Sbalit.cz') {
+	const all: Crumb[] = [[root, '/'], ...c];
 	return `<nav class="sb-crumbs" aria-label="Drobečková navigace"><ol>${all.map(([n, u]) => `<li>${u ? `<a href="${u}">${esc(n)}</a>` : `<span aria-current="page">${esc(n)}</span>`}</li>`).join('')}</ol></nav>`
 		+ jsonld({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: all.map(([n, u], i) => ({ '@type': 'ListItem', position: i + 1, name: n, ...(u ? { item: SITE + u } : {}) })) });
 }
-export function hero(a: { h1: string; lead?: string; badges?: string[]; photo?: string; kicker?: string; sticker?: string; crumbs: Crumb[] }) {
-	return `<section class="sb-hero${a.photo ? ' sb-hero--photo' : ''}"><div class="sb-wrap sb-hero__in"><div class="sb-hero__text">${crumbs(a.crumbs)}${a.kicker ? `<p class="sb-kicker">${a.kicker}</p>` : ''}<h1>${a.h1}</h1>${a.lead ? `<p class="sb-hero__lead">${a.lead}</p>` : ''}`
+export function hero(a: { h1: string; lead?: string; badges?: string[]; photo?: string; kicker?: string; sticker?: string; crumbs: Crumb[]; root?: string }) {
+	return `<section class="sb-hero${a.photo ? ' sb-hero--photo' : ''}"><div class="sb-wrap sb-hero__in"><div class="sb-hero__text">${crumbs(a.crumbs, a.root)}${a.kicker ? `<p class="sb-kicker">${a.kicker}</p>` : ''}<h1>${a.h1}</h1>${a.lead ? `<p class="sb-hero__lead">${a.lead}</p>` : ''}`
 		+ (a.badges?.length ? `<ul class="sb-badges">${a.badges.map((b) => `<li>${icon('check')}${esc(b)}</li>`).join('')}</ul>` : '') + '</div>'
 		+ (a.photo ? `<div class="sb-hero__media"><div class="sb-hero__blob">${a.photo}</div>${a.sticker ? sticker(a.sticker, '', 'sb-hero__sticker') : ''}</div>` : '') + '</div></section>';
 }
 
 /* ---------- article HTML: placeholders -> components ---------- */
-export const fillCount = (s: string) => s.replaceAll('[pocet]', String(toplist().length));
+export const fillCount = (s: string) => facts(s.replaceAll('[pocet]', String(toplist().length)));
 export function content(html: string, ctx: Ctx) {
 	return fillCount(html).replace(/\[toplist([^\]]*)\]/g, (_, a: string) => {
 		const at = Object.fromEntries([...a.matchAll(/(\w+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
-		return (at.title ? `<p class="sb-top__title">${esc(at.title)}</p>` : '') + top(toplist((at.cats ?? '').split(',').filter(Boolean).map(zamSlug), +(at.n ?? 20)), { src: ctx.src }, ctx);
+		return (at.title ? `<p class="sb-top__title"${at.id ? ` id="${esc(at.id)}"` : ''}>${esc(at.title)}</p>` : '') + top(toplist((at.cats ?? '').split(',').filter(Boolean).map(zamSlug), +(at.n ?? 50)), { src: ctx.src }, ctx);
 	}).replace('[kalkulacka]', calculator);
 }
 function calculator() {

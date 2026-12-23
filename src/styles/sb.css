@@ -769,3 +769,27 @@ a.sb-chip:hover { background: var(--violet); color: #fff; }
 .sb-partner__d { display: block; font-size: .93rem; line-height: 1.45; color: #6d5565; }
 .sb-partner__go { display: inline-block; margin-top: 8px; font-weight: 800; font-size: .86rem; color: #c2255c; }
 @media (min-width: 720px) { .sb-partner { padding: 22px 22px 20px; } .sb-partner__l { grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); } }
+
+/* ---------- Facts from providers.json ---------- */
+.sb-ring--none b { font-size: calc(var(--s) * .26); color: var(--muted); }
+.sb-ring--none small { font-size: calc(var(--s) * .13); line-height: 1.05; text-align: center; }
+.sb-chip--warn { background: #fff3d6; color: #7a4b00; }
+.sb-src { margin-top: -.4em; color: var(--muted); }
+.sb-srcs { font-size: .92rem; }
+.sbalit-tabulka small { color: var(--muted); font-weight: 500; }
+#zebricek { scroll-margin-top: 90px; }
+@media (min-width: 760px) { .sbalit-tabulka--wide th, .sbalit-tabulka--wide td, .sbalit-tabulka--wide td:first-child { padding: 11px 10px; font-size: .86rem; } }
+@media (max-width: 759px) {
+	/* 28 rows as stacked cards made the page endless: wide tables scroll sideways with the name pinned */
+	.sbalit-tabulka-wrap--wide { overflow-x: auto; background: #fff; border: 1.5px solid var(--line); border-radius: 18px; box-shadow: var(--sh); -webkit-overflow-scrolling: touch; }
+	.sbalit-tabulka--wide { display: table; width: 820px; font-size: .86rem; } .sbalit-tabulka--cost { width: 560px; }
+	.sbalit-tabulka--wide thead { display: table-header-group; position: static; width: auto; height: auto; overflow: visible; clip: auto; white-space: normal; }
+	.sbalit-tabulka--wide tbody { display: table-row-group; } .sbalit-tabulka--wide tr, .sbalit-tabulka--wide tbody tr { display: table-row; padding: 0; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
+	.sbalit-tabulka--wide th, .sbalit-tabulka--wide td, .sbalit-tabulka--wide td:first-child { display: table-cell; padding: 9px 10px; border: 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; font: 500 .86rem/1.4 var(--body); }
+	.sbalit-tabulka--wide th { background: var(--ink); color: #fff; font-weight: 700; }
+	.sbalit-tabulka--wide td::before, .sbalit-tabulka--wide td::after { content: none; }
+	.sbalit-tabulka--wide th:first-child, .sbalit-tabulka--wide td:first-child { position: sticky; left: 0; z-index: 1; width: 118px; } .sbalit-tabulka--wide td:first-child { background: #fff; box-shadow: 1px 0 0 var(--line); }
+	/* below the tenth place the card keeps name, score, price and links */
+	.sb-top > li:nth-child(n+11) .sb-card__desc, .sb-top > li:nth-child(n+11) .sb-card__pros { display: none; }
+}
+.sb-more { margin: 1.6em 0; padding: 14px 18px; background: #fff; border: 1.5px solid var(--line); border-radius: 18px; } .sb-more summary { cursor: pointer; font-weight: 700; }

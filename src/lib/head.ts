@@ -57,7 +57,7 @@ export function reviewHead(r: Review): Head {
 	const url = SITE + r.path, title = r.seo.title ?? `${r.title} - Sbalit.cz`, desc = r.seo.desc ?? r.excerpt, m = r.media ? media[r.media] : undefined;
 	return { title, desc, robots: ROBOTS, canonical: url,
 		meta: social(title, desc, url, 'article', ogFile('r-' + r.slug, title) ?? (m && { url: m.url, w: m.w, h: m.h, alt: m.alt || r.title, type: m.type }), r.modified !== r.date ? [['og:updated_time', iso(r.modified)]] : [], [], []),
-		ld: [{ '@context': 'https://schema.org', '@type': 'Product', name: r.title, description: r.desc, brand: { '@type': 'Brand', name: r.title }, review: { '@type': 'Review', reviewRating: { '@type': 'Rating', ratingValue: r.rating, bestRating: '10', worstRating: '1' }, author: { '@type': 'Organization', name: 'Redakce Sbalit.cz', url: `${SITE}/o-nas/` }, datePublished: r.modified.slice(0, 10) }, ...(m ? { image: SITE + m.url } : {}) }] };
+		ld: !r.rating ? [] : [{ '@context': 'https://schema.org', '@type': 'Product', name: r.title, description: r.desc, brand: { '@type': 'Brand', name: r.title }, review: { '@type': 'Review', reviewRating: { '@type': 'Rating', ratingValue: r.rating, bestRating: '10', worstRating: '1' }, author: { '@type': 'Organization', name: 'Redakce Sbalit.cz', url: `${SITE}/o-nas/` }, datePublished: r.modified.slice(0, 10) }, ...(m ? { image: SITE + m.url } : {}) }] };
 }
 
 /* ---------- JSON-LD printed at the end of the page ---------- */
