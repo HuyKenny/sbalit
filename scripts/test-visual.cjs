@@ -11,7 +11,7 @@ const MIME = { '.css': 'text/css', '.js': 'text/javascript', '.webp': 'image/web
 const live = {}; // Complianz and theme files still served by WordPress
 (async () => {
 	fs.mkdirSync(out, { recursive: true });
-	const b = await puppeteer.launch({ protocolTimeout: 60000, executablePath: '/usr/bin/chromium', args: ['--no-sandbox', '--hide-scrollbars'] });
+	const start = () => puppeteer.launch({ protocolTimeout: 60000, executablePath: '/usr/bin/chromium', args: ['--no-sandbox', '--hide-scrollbars', '--disable-dev-shm-usage'] }); let b = await start();
 	const open = async (html, p) => {
 		const t = await b.newPage(); await t.setRequestInterception(true);
 		await t.setCookie(...[['banner-status', 'dismissed'], ['policy_id', '16'], ['functional', 'allow'], ['preferences', 'deny'], ['statistics', 'deny'], ['marketing', 'deny'], ['consented_services', '']].map(([a, v]) => ({ name: 'cmplz_' + a, value: v, url: 'https://sbalit.cz/' })));
@@ -26,8 +26,9 @@ const live = {}; // Complianz and theme files still served by WordPress
 	};
 	const shot = async (t, w) => { await t.bringToFront(); await t.setViewport({ width: w, height: 900 }); await t.evaluate(async () => { await Promise.all([...document.images].map((i) => i.complete || new Promise((r) => { i.onload = i.onerror = r; }))); await Promise.all([...document.images].map((i) => i.decode().catch(() => 0))); window.scrollTo(0, 0); }); await new Promise((r) => setTimeout(r, 350)); return Buffer.from(await t.screenshot({ fullPage: true, type: 'jpeg', quality: 92 })); };
 	const raw = async (p) => sharp(p, { limitInputPixels: false }).removeAlpha().raw().toBuffer({ resolveWithObject: true });
-	for (const p of todo) {
+	for (const p of todo) for (let tries = 0; tries < 3; tries++) {
 		try {
+			if (!b.connected) b = await start();
 			const [a, c] = await Promise.all([open(zlib.gunzipSync(fs.readFileSync(SNAP + p.replaceAll('/', '%2F') + '.html.gz')).toString(), p), open(fs.readFileSync(`dist${p}index.html`, 'utf8'), p)]);
 			for (const w of W) {
 				const A = await shot(a, w), C = await shot(c, w); if (A.equals(C)) { console.log(`OK   ${w} ${p}`); continue; }
@@ -38,8 +39,8 @@ const live = {}; // Complianz and theme files still served by WordPress
 				console.log(`${same ? 'OK  ' : 'DIFF'} ${w} ${p} ${same ? '' : `height ${x.info.height}/${y.info.height} px ${d} first row ${first}`}`);
 				if (!same) { const f = `${out}/${p.replaceAll('/', '_')}${w}`; fs.writeFileSync(f + '-wp.jpg', A); fs.writeFileSync(f + '-astro.jpg', C); }
 			}
-			await a.close(); await c.close();
-		} catch (e) { console.log('FAIL', p, e.message); }
+			await a.close(); await c.close(); break;
+		} catch (e) { if (tries === 2) console.log('FAIL', p, e.message); await b.close().catch(() => 0); }
 	}
 	await b.close(); console.log('END');
 })();

@@ -20,6 +20,19 @@
 	function sync() {
 		CATS.forEach(function (c) { var on = c === 'functional' || get(c) === 'allow'; $$('input.cmplz-' + c).forEach(function (i) { i.checked = on; if (c === 'functional') i.disabled = true; }); body.classList.toggle('cmplz-' + c, on); });
 	}
+	/* embeds (YouTube) stay blocked behind a placeholder until marketing consent */
+	function embeds() {
+		var on = get('marketing') === 'allow';
+		$$('iframe[data-src-cmplz]').forEach(function (f) {
+			var box = f.parentElement, note = $('.cmplz-blocked-content-notice', box);
+			if (on) { if (f.getAttribute('src') !== f.dataset.srcCmplz) f.src = f.dataset.srcCmplz; box.classList.remove('cmplz-blocked-content-container'); box.style.backgroundImage = ''; if (note) note.remove(); return; }
+			if (f.getAttribute('src') !== 'about:blank') f.src = 'about:blank';
+			box.classList.add('cmplz-blocked-content-container'); box.style.backgroundImage = 'url(' + f.dataset.placeholderImage + ')';
+			if (note) return;
+			note = document.createElement('button'); note.type = 'button'; note.className = 'cmplz-blocked-content-notice'; note.textContent = 'Klepnutím přijměte marketingové soubory cookie a povolte tento obsah';
+			note.addEventListener('click', function () { save(function (c) { return c === 'marketing' || get(c) === 'allow'; }); show(false); }); box.appendChild(note);
+		});
+	}
 	function show(open) {
 		if (!banner) return;
 		banner.classList.remove('cmplz-hidden'); banner.classList.toggle('cmplz-show', open); banner.classList.toggle('cmplz-dismissed', !open);
@@ -27,7 +40,7 @@
 	}
 	function save(want) {
 		CATS.forEach(function (c) { set(c, c === 'functional' || want(c) ? 'allow' : 'deny'); });
-		set('policy_id', POLICY); set('banner-status', 'dismissed'); sync(); dropGa(); ga();
+		set('policy_id', POLICY); set('banner-status', 'dismissed'); sync(); dropGa(); ga(); embeds();
 	}
 	function prefs(open) {
 		if (!banner) return;
@@ -49,5 +62,5 @@
 	// cookie policy page: undo the e-mail obfuscation
 	$$('.cmplz-obfuscate').forEach(function (o) { $$('span', o).forEach(function (s) { s.remove(); }); });
 	if (page) { page.style.display = 'block'; var nojs = document.getElementById('cmplz-manage-consent-container-nojavascript'); if (nojs) nojs.style.display = 'none'; }
-	body.classList.add('cmplz-eu', 'cmplz-optin'); sync(); ga(); show(get('banner-status') !== 'dismissed');
+	body.classList.add('cmplz-eu', 'cmplz-optin'); sync(); ga(); embeds(); show(get('banner-status') !== 'dismissed');
 })();
